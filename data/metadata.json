@@ -1,0 +1,234 @@
+{
+  "origins": {
+    "skyline:gale_kin": {
+      "icon": "assets/images/origins/gale_kin.svg",
+      "categories": [
+        "Mobility",
+        "Exploration"
+      ],
+      "added": "2026-11-02",
+      "related": [
+        "skyline:reef_warden"
+      ],
+      "notes": [
+        "Sample entry. Replace it with your own notes."
+      ]
+    },
+    "skyline:reef_warden": {
+      "icon": "assets/images/origins/reef_warden.svg",
+      "categories": [
+        "Environmental",
+        "Exploration"
+      ],
+      "added": "2026-11-18",
+      "related": [
+        "skyline:gale_kin"
+      ],
+      "notes": [
+        "Sample entry with one unresolved power."
+      ]
+    },
+    "deep:cinderborn": {
+      "icon": "assets/images/origins/cinderborn.svg",
+      "categories": [
+        "Combat",
+        "Survival"
+      ],
+      "added": "2026-12-01",
+      "related": [
+        "deep:delver"
+      ],
+      "notes": [
+        "Sample entry. Replace it with your own notes."
+      ]
+    },
+    "deep:delver": {
+      "icon": "assets/images/origins/delver.svg",
+      "categories": [
+        "Utility",
+        "Survival"
+      ],
+      "added": "2026-12-10",
+      "related": [
+        "deep:cinderborn"
+      ],
+      "notes": [
+        "Sample entry. Replace it with your own notes."
+      ]
+    },
+    "aerodine:aero": {
+      "tags": [
+        "Mobility",
+        "Pyrophobic",
+        "Reduced HP"
+      ]
+    },
+    "aeromancer:aeromancer": {
+      "tags": [
+        "Versatile",
+        "Form-Changer"
+      ]
+    },
+    "chaplain:chaplain": {
+      "tags": [
+        "Support",
+        "Item Upgrades"
+      ]
+    },
+    "tetherchrysalis:chrysalis": {
+      "tags": [
+        "Mobility",
+        "No Natural Regen"
+      ]
+    },
+    "drifter:drifter": {
+      "tags": [
+        "Combat",
+        "Stealth",
+        "Mobility",
+        "Reduced HP"
+      ]
+    },
+    "ebony:ebony": {
+      "tags": [
+        "Mobility",
+        "Aerial",
+        "Combat"
+      ]
+    },
+    "embereyed:eyed": {
+      "tags": [
+        "Mobility",
+        "Reduced Armor"
+      ]
+    },
+    "gale:silk": {
+      "tags": [
+        "Mobility",
+        "Crowd Control",
+        "Reduced HP"
+      ]
+    },
+    "sau_grandling:grandling": {
+      "tags": [
+        "Size Changer",
+        "Tank",
+        "Bonus Inventory"
+      ]
+    },
+    "hallow:lumi": {
+      "tags": [
+        "Combat",
+        "Stealth",
+        "Reduced Armor"
+      ]
+    },
+    "aromaveil_hotshot:hotshot": {
+      "tags": [
+        "Combat",
+        "Mobility",
+        "Armor Breaker",
+        "Armor-Bypassing Damage"
+      ]
+    },
+    "icari:fell": {
+      "tags": [
+        "Mobility",
+        "Aerial",
+        "Reduced Armor"
+      ]
+    },
+    "aromaveil_kamuro:kamuro": {
+      "tags": [
+        "Combat",
+        "Firework Specialist"
+      ]
+    },
+    "kiyotsune:kiyotsune": {
+      "tags": [
+        "Mobility",
+        "Snow Lover",
+        "Combat"
+      ]
+    },
+    "skitt:curlz": {
+      "tags": [
+        "Combat",
+        "Mobility"
+      ]
+    },
+    "lucciola:lucciola": {
+      "tags": [
+        "Size Changer",
+        "Mobility"
+      ]
+    },
+    "tetherparagons:malefic": {
+      "tags": [
+        "Combat",
+        "Stealth",
+        "Undead"
+      ]
+    },
+    "aromaveil_prismic:prismic": {
+      "tags": [
+        "Mobility",
+        "Aerial"
+      ]
+    },
+    "vsawtooth:sawtooth": {
+      "tags": [
+        "Combat",
+        "Aquatic"
+      ]
+    },
+    "lumisparrow:sparrow": {
+      "tags": [
+        "Mobility",
+        "Aerial",
+        "Combat",
+        "Armor-Bypassing Damage"
+      ]
+    },
+    "tethersubnautic:subnautic": {
+      "tags": [
+        "Aquatic",
+        "Pyrophobic"
+      ]
+    },
+    "aromaveil_tellurgist:tellurgist": {
+      "tags": [
+        "Support",
+        "Hydrophobic"
+      ]
+    },
+    "aromaveil_lost:lost": {
+      "tags": [
+        "Combat",
+        "Undead",
+        "Armor-Bypassing Damage"
+      ]
+    },
+    "ari_vespa:vespa": {
+      "tags": [
+        "Combat",
+        "Mobility"
+      ]
+    },
+    "wandrian:wandrian": {
+      "tags": [
+        "Mobility"
+      ]
+    }
+  },
+  "powers": {
+    "skyline:frail_frame": {
+      "drawback": true
+    },
+    "deep:sunsick": {
+      "drawback": true
+    }
+  },
+  "removed": [],
+  "custom": []
+}

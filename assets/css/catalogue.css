@@ -1,0 +1,211 @@
+.intro {
+  margin-bottom: 16px;
+}
+
+.intro p {
+  margin: 2px 0 0;
+  color: var(--text-2);
+}
+
+input[type=search],
+button {
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+input[type=search] {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 1rem;
+}
+
+.tag-bar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+
+#tag-menu summary {
+  padding: 3px 12px;
+  cursor: pointer;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.tags {
+  position: absolute;
+  z-index: 10;
+  left: 0;
+  width: min(320px, 100%);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: 0 8px 24px #0009;
+}
+
+#tag-menu:not([open]) .tags {
+  display: none;
+}
+
+.tags button {
+  flex: none;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.match {
+  display: flex;
+}
+
+.match button {
+  border-radius: 0;
+  color: var(--text-2);
+}
+
+.match button:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.match button:last-child {
+  border-left: 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.match button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+button.tag {
+  color: var(--tag);
+  border-color: color-mix(in srgb, var(--tag) 45%, transparent);
+}
+
+button.tag[aria-pressed="true"] {
+  background: var(--tag);
+  border-color: var(--tag);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0 8px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 6px;
+  color: var(--muted);
+}
+
+.status p {
+  margin: 0;
+}
+
+button {
+  padding: 3px 12px;
+  cursor: pointer;
+}
+
+#cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+}
+
+.card {
+  display: flex;
+  gap: 12px;
+  height: 100%;
+  padding: 12px;
+  color: inherit;
+  text-decoration: none;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--origin);
+  border-radius: 4px;
+}
+
+.card:hover {
+  background: var(--surface);
+  border-color: var(--accent);
+  border-left-color: var(--origin);
+}
+
+.card h2 {
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 3px 0 8px;
+  color: var(--text-2);
+  font-size: .88rem;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  align-items: center;
+  font-size: .75rem;
+}
+
+#empty {
+  text-align: center;
+  padding: 40px 0;
+  color: var(--text-2);
+}
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.pager button[aria-current] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.pager button:disabled {
+  opacity: .4;
+  cursor: default;
+}
+
+/* Long tag names wrap instead of widening the page. */
+#cards li,
+.card > div {
+  min-width: 0;
+}
+
+.card-meta .chip {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}

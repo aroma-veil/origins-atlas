@@ -1,0 +1,44 @@
+<!doctype html>
+$marker
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badlands SMP</title>
+<link href="https://fonts.cdnfonts.com/css/minecraft-3" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/catalogue.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="index.html">Badlands SMP</a>
+<nav><a href="index.html" aria-current="page">Origins</a><a href="about.html">About</a><a href="changelog.html">Changelog</a></nav></header>
+<main>
+<div class="intro"><h1>Origins</h1><p>Browse the origins available on this server.</p></div>
+<form id="controls" role="search" hidden>
+  <label class="sr" for="q">Search origins</label>
+  <input id="q" type="search" placeholder="Search origins, powers, tags, IDs…" autocomplete="off">
+  <div class="tag-bar">
+    <details id="tag-menu">
+      <summary>Tags <span id="tag-count"></span></summary>
+      <div id="tags" class="tags" role="group" aria-label="Filter by tag">$tags</div>
+    </details>
+    <div id="match" class="match" role="group" aria-label="Tag matching">
+      <button type="button" data-match="any" aria-pressed="true" title="Show origins with at least one selected tag">Any (OR)</button>
+      <button type="button" data-match="all" aria-pressed="false" title="Show origins with every selected tag">All (AND)</button>
+    </div>
+  </div>
+</form>
+<div class="status"><p id="count" role="status">$total Origins</p><button type="button" class="clear" hidden>Clear filters</button></div>
+<ul id="cards">
+$cards
+</ul>
+<nav id="pager" class="pager" aria-label="Catalogue pages" hidden></nav>
+<div id="empty" hidden><p>No origins match these filters.</p><button type="button" class="clear">Clear filters</button></div>
+</main>
+<footer>Data generated $generated</footer>
+<script type="application/json" id="catalogue-data">$data</script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/catalogue.js"></script>
+</body>
+</html>

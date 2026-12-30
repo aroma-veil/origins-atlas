@@ -1,0 +1,195 @@
+.back {
+  display: inline-block;
+  margin-bottom: 14px;
+  text-decoration: none;
+}
+
+.panel {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--origin);
+  border-radius: 4px;
+}
+
+.identity {
+  display: flex;
+  gap: 18px;
+  padding: 20px;
+}
+
+.identity .icon {
+  width: 72px;
+  height: 72px;
+}
+
+.identity .placeholder {
+  font-size: 2.2rem;
+}
+
+.identity p {
+  margin: 6px 0 10px;
+  color: var(--text-2);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 10px 0 0;
+  font-size: .8rem;
+}
+
+.meta div {
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+}
+
+.meta dt {
+  color: var(--muted);
+}
+
+.meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+section {
+  border-top: 1px solid var(--border);
+  padding: 16px 20px;
+}
+
+section h2 {
+  font-size: .85rem;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  color: var(--text-2);
+  margin-bottom: 4px;
+}
+
+.power {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 12px;
+}
+
+.power:last-child {
+  border-bottom: 0;
+}
+
+.power:target {
+  background: var(--surface);
+  box-shadow: 0 0 0 10px var(--surface);
+}
+
+.power-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.power-name {
+  font-size: 1.12rem;
+  color: var(--power);
+}
+
+.power-desc {
+  margin: 4px 0 0;
+  color: var(--power);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.missing .power-name,
+.missing .power-desc {
+  color: var(--muted);
+}
+
+.anchor {
+  margin-left: auto;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0 4px;
+}
+
+.badge {
+  position: relative;
+  font: "Minecraft", .78rem ui-monospace, "Cascadia Mono", Consolas, monospace;
+  padding: 0 4px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: var(--bg);
+  color: var(--accent);
+  cursor: help;
+}
+
+.badge span[aria-hidden="true"] {
+  text-shadow: 0.125em 0.125em 0 #3f3f3f;
+}
+
+.badge-star {
+  color: #e8cf87;
+}
+
+.badge-active {
+  color: #87d6c4;
+}
+
+.tip {
+  visibility: hidden;
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  top: calc(100% + 5px);
+  width: max-content;
+  max-width: min(260px, 70vw);
+  padding: 7px 10px;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  color: var(--text);
+  font: .82rem/1.45 var(--body);
+  white-space: pre-line;
+}
+
+.badge:hover .tip,
+.badge:focus .tip {
+  visibility: visible;
+}
+
+.mc-hover {
+  border-bottom: 1px dotted currentColor;
+  cursor: help;
+}
+
+.mc-obfuscated {
+  filter: blur(3px);
+}
+
+.mc-obfuscated:hover,
+.mc-obfuscated:focus {
+  filter: none;
+}
+
+@media (max-width: 500px) {
+  .identity {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .identity .icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  section {
+    padding: 14px;
+  }
+}

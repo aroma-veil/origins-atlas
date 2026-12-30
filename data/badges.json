@@ -1,0 +1,17 @@
+{
+  "info": {
+    "symbol": "[i]",
+    "label": "Information",
+    "description": "Informational badge."
+  },
+  "star": {
+    "symbol": "[*]",
+    "label": "Star",
+    "description": "Star badge."
+  },
+  "active": {
+    "symbol": "[a]",
+    "label": "Active",
+    "description": "Indicates an active ability."
+  }
+}
