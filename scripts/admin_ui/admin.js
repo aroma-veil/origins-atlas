@@ -62,6 +62,9 @@
     };
     tags.append(input);
 
+    const tips = el("button", { type: "button", textContent: origin.tips ? "Edit tips" : "Add tips" });
+    tips.onclick = () => openTips(origin);
+
     const action = el("button", { type: "button", textContent: origin.removed ? "Restore" : "Remove" });
     action.onclick = () => {
       if (origin.removed) return send("/api/restore", { resource_id: origin.resource_id }, `${origin.name} restored`);
@@ -73,7 +76,7 @@
 
     const note = `${origin.powers} powers${origin.custom ? " · added by hand" : ""}${origin.removed ? " · removed" : ""}`;
     const item = el("li", { className: origin.removed ? "removed" : "" },
-      el("div", { className: "name" }, origin.name, el("small", { textContent: note })), tags, action);
+      el("div", { className: "name" }, origin.name, el("small", { textContent: note })), tags, el("div", { className: "row" }, tips, action));
     item.dataset.id = origin.resource_id;
     return item;
   }
@@ -94,6 +97,10 @@
     $("#run").disabled = !state.has_source;
     if (state.has_source && $("#source").textContent === "No folder chosen") {
       $("#source").textContent = "Using the last chosen folder";
+    }
+    if ($("#color").options.length === 1) {
+      $("#color").append(...Object.keys(state.colors).map(name =>
+        el("option", { value: name, textContent: name.replace("_", " ") })));
     }
     filter();
     renderGithub();
@@ -154,6 +161,94 @@
       $("#adding").open = false;
     }
   });
+
+  // Tips editor
+  const box = $("#tips-text");
+  let editing = null, timer, latest = 0;
+
+  async function preview() {
+    const request = ++latest;
+    try {
+      const response = await fetch("/api/preview", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Atlas-Token": state.token },
+        body: JSON.stringify({ tips: box.value })
+      });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error);
+      // The server escapes all typed text, so this HTML is safe to insert.
+      if (request === latest) $("#preview").innerHTML = result.html;
+    } catch (error) {
+      $("#tips-error").textContent = `Preview failed: ${error.message}`;
+    }
+  }
+
+  function changed() {
+    clearTimeout(timer);
+    timer = setTimeout(preview, 200);
+  }
+
+  function openTips(origin) {
+    editing = origin;
+    $("#tips-heading").textContent = `Tips and Tricks: ${origin.name}`;
+    $("#tips-error").textContent = "";
+    $("#preview").replaceChildren();
+    box.value = origin.tips;
+    $("#tips").showModal();
+    preview();
+  }
+
+  // Replaces the selection, keeping the middle part selected.
+  function insert(before, middle, after) {
+    const start = box.selectionStart;
+    box.setRangeText(before + middle + after, start, box.selectionEnd);
+    box.focus();
+    box.setSelectionRange(start + before.length, start + before.length + middle.length);
+    changed();
+  }
+
+  const selected = () => box.value.slice(box.selectionStart, box.selectionEnd);
+  const wrap = mark => insert(mark, selected() || "text", mark);
+
+  document.querySelectorAll("[data-wrap]").forEach(button => {
+    button.onclick = () => wrap(button.dataset.wrap);
+  });
+  document.querySelectorAll("[data-prefix]").forEach(button => {
+    button.onclick = () => {
+      // Extend the selection to whole lines, then prefix each one.
+      const start = box.value.lastIndexOf("\n", box.selectionStart - 1) + 1;
+      let end = box.value.indexOf("\n", box.selectionEnd);
+      if (end < 0) end = box.value.length;
+      box.setSelectionRange(start, end);
+      insert("", selected().split("\n").map(line => button.dataset.prefix + line).join("\n"), "");
+    };
+  });
+  $("#color").onchange = event => {
+    if (event.target.value) insert(`{${event.target.value}}`, selected() || "text", "{/}");
+    event.target.value = "";
+  };
+  $("#code").onclick = () => {
+    const text = selected();
+    if (text.includes("\n") || !text) insert("\n```\n", text || "code", "\n```\n");
+    else wrap("`");
+  };
+  box.addEventListener("input", changed);
+  box.addEventListener("keydown", event => {
+    const mark = { b: "**", i: "*", u: "__" }[event.key.toLowerCase()];
+    if (mark && (event.ctrlKey || event.metaKey)) {
+      event.preventDefault();
+      wrap(mark);
+    }
+  });
+
+  const discard = () => box.value === editing.tips || confirm("Discard your unsaved changes?");
+  $("#tips-cancel").onclick = () => { if (discard()) $("#tips").close(); };
+  $("#tips").addEventListener("cancel", event => { if (!discard()) event.preventDefault(); });
+  $("#tips-save").onclick = async () => {
+    const body = { resource_id: editing.resource_id, tips: box.value };
+    if (await send("/api/tips", body, `Tips saved for ${editing.name}`)) $("#tips").close();
+    else $("#tips-error").textContent = $("#status").textContent;
+  };
 
   fetch("/api/state").then(async response => {
     const result = await response.json();

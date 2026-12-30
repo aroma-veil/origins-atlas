@@ -179,3 +179,11 @@ footer {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.tips { overflow-wrap: anywhere; }
+.tips p, .tips ul, .tips ol, .tips blockquote, .tips pre { margin: 8px 0; }
+.tips ul, .tips ol { padding-left: 24px; }
+.tips blockquote { margin-inline: 0; padding-left: 12px; border-left: 3px solid var(--origin, var(--accent)); color: var(--text-2); }
+.tips code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .9em; background: var(--bg); border: 1px solid var(--border); border-radius: 3px; padding: 0 4px; }
+.tips pre { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 10px 12px; overflow-x: auto; }
+.tips pre code { border: 0; padding: 0; background: none; }

@@ -12,6 +12,7 @@ It opens `http://127.0.0.1:8000/admin` (use `--port` if 8000 is busy). There you
 
 - choose your datapacks folder, then run the crawler and generator;
 - add origins by hand, remove them, and restore removed crawled ones;
+- write a "Tips and Tricks" section for any origin (Markdown with a live preview);
 - add and remove tags. A tag's colour comes from its name, ignoring case.
 
 Every change rebuilds the site. Then publish it:

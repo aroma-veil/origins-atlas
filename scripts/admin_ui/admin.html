@@ -73,6 +73,27 @@
     <ul id="list"></ul>
   </section>
 </main>
+<dialog id="tips" aria-labelledby="tips-heading">
+  <h2 id="tips-heading">Tips and Tricks</h2>
+  <div class="row toolbar">
+    <button type="button" data-wrap="**" title="Bold (Ctrl+B)"><b>B</b></button>
+    <button type="button" data-wrap="*" title="Italic (Ctrl+I)"><i>I</i></button>
+    <button type="button" data-wrap="__" title="Underline (Ctrl+U)"><u>U</u></button>
+    <select id="color" aria-label="Text color"><option value="">Color…</option></select>
+    <button type="button" data-prefix="- ">• List</button>
+    <button type="button" data-prefix="1. ">1. List</button>
+    <button type="button" data-prefix="> ">Quote</button>
+    <button type="button" id="code">Code</button>
+  </div>
+  <textarea id="tips-text" rows="10" maxlength="20000" aria-label="Tips in Markdown"></textarea>
+  <p class="muted">**bold**, *italic*, __underline__, {red}color{/} or {#ff8800}color{/}, - list, &gt; quote, `code`, ``` for a code block. Leave empty to hide the section.</p>
+  <div id="preview" class="tips" aria-label="Preview"></div>
+  <p id="tips-error" role="alert"></p>
+  <div class="row">
+    <button type="button" id="tips-save">Save tips</button>
+    <button type="button" id="tips-cancel">Cancel</button>
+  </div>
+</dialog>
 <template id="power">
   <fieldset>
     <label>Power name <input data-field="name"></label>

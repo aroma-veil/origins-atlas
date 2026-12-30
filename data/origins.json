@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "generated": "2026-12-30",
-  "datapacks_scanned": 25,
-  "origin_count": 25,
+  "datapacks_scanned": 28,
+  "origin_count": 28,
   "origins": [
     {
       "id": "aerodine-aero",
@@ -6848,6 +6848,1074 @@
       "notes": []
     },
     {
+      "id": "aromaveil-fracture-fracture",
+      "name": "Fracture",
+      "description": [
+        {
+          "text": ""
+        },
+        {
+          "text": "☠ Playstyle: Observer",
+          "color": "#ff8934"
+        },
+        {
+          "text": "\nPrisoners to a curse robbing them of life. Fractures roam the world, able to influence only through cracks in reality."
+        }
+      ],
+      "description_plain": "☠ Playstyle: Observer\nPrisoners to a curse robbing them of life. Fractures roam the world, able to influence only through cracks in reality.",
+      "color": "#ffffff",
+      "icon": null,
+      "categories": [],
+      "added": null,
+      "updated": null,
+      "author": null,
+      "source": "aromaveil_fracture",
+      "resource_id": "aromaveil_fracture:fracture",
+      "datapack": "aromaveil_fracture",
+      "source_file": "data/aromaveil_fracture/origins/fracture.json",
+      "powers": [
+        {
+          "id": "aromaveil-fracture-intangible",
+          "resource_id": "aromaveil_fracture:intangible",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#d7811a"
+            },
+            {
+              "text": "⇵",
+              "color": "#f38710"
+            },
+            {
+              "text": "] ",
+              "color": "#d7811a"
+            },
+            {
+              "text": "Banished",
+              "color": "#f38710",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[⇵] Banished",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "A stranger to the world, yet wandering all the same.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You are "
+            },
+            {
+              "text": "totally intangible",
+              "color": "#e01b24"
+            },
+            {
+              "text": ". You can interact neither with blocks nor entities.\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " Mobs pay no heed to you, "
+            },
+            {
+              "text": "ignoring",
+              "color": "#e01b24"
+            },
+            {
+              "text": " you.\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You are of "
+            },
+            {
+              "text": "eldritch",
+              "color": "#e01b24"
+            },
+            {
+              "text": " nature."
+            }
+          ],
+          "description_plain": "A stranger to the world, yet wandering all the same.\n◆ You are totally intangible. You can interact neither with blocks nor entities.\n◆ Mobs pay no heed to you, ignoring you.\n◆ You are of eldritch nature.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "netherexp:textures/item/spirit_armor_trim_smithing_template.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Fractured and Shattered",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "This power is only active while you're ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Fragmented",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Fractured and Shattered\n» This power is only active while you're Fragmented."
+            }
+          ],
+          "source_file": "data/aromaveil_fracture/powers/intangible.json"
+        },
+        {
+          "id": "aromaveil-fracture-model",
+          "resource_id": "aromaveil_fracture:model",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#d7811a"
+            },
+            {
+              "text": "⇵",
+              "color": "#f38710"
+            },
+            {
+              "text": "] ",
+              "color": "#d7811a"
+            },
+            {
+              "text": "Tarnished Body",
+              "color": "#f38710",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[⇵] Tarnished Body",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "A body ravaged by ",
+              "italic": true
+            },
+            {
+              "text": "curse",
+              "italic": true,
+              "color": "#a51d2d",
+              "obfuscated": true
+            },
+            {
+              "text": ", its humanity unrecognizable.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " Your body is "
+            },
+            {
+              "text": "black as tar",
+              "color": "#e01b24"
+            },
+            {
+              "text": ", red "
+            },
+            {
+              "text": "outlining",
+              "color": "#e01b24"
+            },
+            {
+              "text": " its shape.\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " Your "
+            },
+            {
+              "text": "legs",
+              "color": "#e01b24"
+            },
+            {
+              "text": " are "
+            },
+            {
+              "text": "gone",
+              "color": "#e01b24"
+            },
+            {
+              "text": ", for spirits need none."
+            }
+          ],
+          "description_plain": "A body ravaged by curse, its humanity unrecognizable.\n◆ Your body is black as tar, red outlining its shape.\n◆ Your legs are gone, for spirits need none.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "netherexp:textures/item/spirit_armor_trim_smithing_template.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Fractured and Shattered",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "This power is only active while you're ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Fragmented",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Fractured and Shattered\n» This power is only active while you're Fragmented."
+            }
+          ],
+          "source_file": "data/aromaveil_fracture/powers/model.json"
+        },
+        {
+          "id": "aromaveil-fracture-flight",
+          "resource_id": "aromaveil_fracture:flight",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Ethereal Wanderer",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Ethereal Wanderer",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Gravity is a suggestion, as are many laws of the material.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can "
+            },
+            {
+              "text": "fly in the air",
+              "color": "#e01b24"
+            },
+            {
+              "text": " indefinitely."
+            }
+          ],
+          "description_plain": "Gravity is a suggestion, as are many laws of the material.\n◆ You can fly in the air indefinitely.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "netherexp:textures/item/spirit_armor_trim_smithing_template.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Fractured and Shattered",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "This power is only active while you're ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Fragmented",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Fractured and Shattered\n» This power is only active while you're Fragmented."
+            }
+          ],
+          "source_file": "data/aromaveil_fracture/powers/flight.json"
+        },
+        {
+          "id": "aromaveil-fracture-trace",
+          "resource_id": "aromaveil_fracture:trace",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Faint Vestige",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Faint Vestige",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Treasure what little you remember of this world.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can leave a "
+            },
+            {
+              "text": "trace",
+              "color": "#e01b24"
+            },
+            {
+              "text": " on three chosen players. \n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can "
+            },
+            {
+              "text": "teleport",
+              "color": "#e01b24"
+            },
+            {
+              "text": " to them at will."
+            }
+          ],
+          "description_plain": "Treasure what little you remember of this world.\n◆ You can leave a trace on three chosen players. \n◆ You can teleport to them at will.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "netherexp:textures/item/spirit_armor_trim_smithing_template.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Fractured and Shattered",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "This power is only active while you're ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Fragmented",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Fractured and Shattered\n» This power is only active while you're Fragmented."
+            },
+            {
+              "symbol": "[*]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/star.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Trace of Camaraderie ",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "You can trace a player by pressing ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "[",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.use",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "]",
+                  "color": "#77767b"
+                },
+                {
+                  "text": " while looking at them, if they haven't been traced. ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "You can teleport to marked players by pressing ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "[",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.origins.primary_active",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": " ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "+",
+                  "color": "#77767b"
+                },
+                {
+                  "text": " ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "keybind": "key.attack",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "/",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.pickItem",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "/",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.use",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "]",
+                  "color": "#77767b"
+                },
+                {
+                  "text": ". ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "  ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "[",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.attack",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "]",
+                  "color": "#77767b"
+                },
+                {
+                  "text": " teleports you to the ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "first player",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "  ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "[",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.pickItem",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "]",
+                  "color": "#77767b"
+                },
+                {
+                  "text": " teleports you to the ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "second player",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "  ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "[",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.use",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "]",
+                  "color": "#77767b"
+                },
+                {
+                  "text": " teleports you to the ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "third player",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                }
+              ],
+              "text_plain": "♦ Trace of Camaraderie \n» You can trace a player by pressing [Right Click] while looking at them, if they haven't been traced. \n» You can teleport to marked players by pressing [G + Left Click/key.pickItem/Right Click]. \n  » [Left Click] teleports you to the first player.\n  » [key.pickItem] teleports you to the second player.\n  » [Right Click] teleports you to the third player.\n"
+            }
+          ],
+          "source_file": "data/aromaveil_fracture/powers/trace.json"
+        },
+        {
+          "id": "aromaveil-fracture-echoes",
+          "resource_id": "aromaveil_fracture:echoes",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Echoes from Beyond",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Echoes from Beyond",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Its song became more colorful by the second.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can "
+            },
+            {
+              "text": "sing",
+              "color": "#e01b24"
+            },
+            {
+              "text": " to drive mobs near you into "
+            },
+            {
+              "text": "madness",
+              "color": "#e01b24"
+            },
+            {
+              "text": ", turning them on each other.\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Traced players",
+              "color": "#e01b24"
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "powerful mobs",
+              "color": "#e01b24"
+            },
+            {
+              "text": " don't succumb and"
+            },
+            {
+              "text": " other players",
+              "color": "#e01b24"
+            },
+            {
+              "text": " suffer "
+            },
+            {
+              "text": "psychosis",
+              "color": "#e01b24"
+            },
+            {
+              "text": " instead."
+            }
+          ],
+          "description_plain": "Its song became more colorful by the second.\n◆ You can sing to drive mobs near you into madness, turning them on each other.\n◆ Traced players and powerful mobs don't succumb and other players suffer psychosis instead.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/active.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Color Out Of Space",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Press ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "[",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.origins.secondary_active",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "]",
+                  "color": "#77767b"
+                },
+                {
+                  "text": " to activate this ability, applying ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Madness/Psychosis",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": " to ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "mobs/players",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ". ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "  »",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Mobs under ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "40 max HP",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": " become afflicted with ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Madness",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": ": they will attack each other until death.",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "  »",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Players' ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Psychosis (00:15)",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": " causes them to ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "lash out",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": " at a random nearby player at a ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "15%",
+                  "color": "#e01b24"
+                },
+                {
+                  "text": " chance, dealing damage to them.",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Color Out Of Space\n» Press [V] to activate this ability, applying Madness/Psychosis to mobs/players. \n  » Mobs under 40 max HP become afflicted with Madness: they will attack each other until death.\n  » Players' Psychosis (00:15) causes them to lash out at a random nearby player at a 15% chance, dealing damage to them."
+            }
+          ],
+          "source_file": "data/aromaveil_fracture/powers/echoes.json"
+        },
+        {
+          "id": "aromaveil-fracture-smite",
+          "resource_id": "aromaveil_fracture:smite",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#bf4040"
+            },
+            {
+              "text": "▼",
+              "color": "#d51010"
+            },
+            {
+              "text": "] ",
+              "color": "#bf4040"
+            },
+            {
+              "text": "Mistake to Redact",
+              "color": "#d51010",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▼] Mistake to Redact",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Victims of ",
+              "italic": true
+            },
+            {
+              "text": "curse",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": " are considered mistakes. What works against the unholy hurts them, too.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You will "
+            },
+            {
+              "text": "teleport to spawn",
+              "color": "#e01b24"
+            },
+            {
+              "text": " when hit by a weapon with "
+            },
+            {
+              "text": "Smite",
+              "color": "#e01b24"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "description_plain": "Victims of curse are considered mistakes. What works against the unholy hurts them, too.\n◆ You will teleport to spawn when hit by a weapon with Smite.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_fracture/powers/smite.json"
+        },
+        {
+          "id": "aromaveil-fracture-credits",
+          "resource_id": "aromaveil_fracture:credits",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#e99aa8"
+            },
+            {
+              "text": "❤",
+              "color": "#f56dc8"
+            },
+            {
+              "text": "]",
+              "color": "#e99aa8"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Credits",
+              "color": "#f56dc8",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[❤] Credits",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "-",
+              "color": "#f56dc8"
+            },
+            {
+              "text": " Made by "
+            },
+            {
+              "text": "@aromaveil",
+              "color": "#f56dc8"
+            }
+          ],
+          "description_plain": "- Made by @aromaveil",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_fracture/powers/credits.json"
+        }
+      ],
+      "notes": []
+    },
+    {
       "id": "aromaveil-kamuro-kamuro",
       "name": "Kamuro",
       "description": "Pyrotechnicians at heart, the Kamuro make fireworks out of anything. §oAnything§r.",
@@ -7267,6 +8335,1534 @@
           "color": null,
           "badges": [],
           "source_file": "data/aromaveil_kamuro/powers/flammable_powders.json"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "aromaveil-monolith-monolith",
+      "name": "Monolith",
+      "description": [
+        {
+          "text": ""
+        },
+        {
+          "text": "⚓ Playstyle: Controller",
+          "color": "#e01b24"
+        },
+        {
+          "text": "\nWardens from beyond reality's fabric, Monoliths have total control over Limbo: an inescapable prison where the guilty rot and, eventually, succumb to "
+        },
+        {
+          "text": "curse",
+          "obfuscated": true,
+          "color": "#c01c28"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "description_plain": "⚓ Playstyle: Controller\nWardens from beyond reality's fabric, Monoliths have total control over Limbo: an inescapable prison where the guilty rot and, eventually, succumb to curse.",
+      "color": "#ffffff",
+      "icon": null,
+      "categories": [],
+      "added": null,
+      "updated": null,
+      "author": null,
+      "source": "aromaveil_monolith",
+      "resource_id": "aromaveil_monolith:monolith",
+      "datapack": "aromaveil_monolith",
+      "source_file": "data/aromaveil_monolith/origins/monolith.json",
+      "powers": [
+        {
+          "id": "aromaveil-monolith-weigh",
+          "resource_id": "aromaveil_monolith:weigh",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#d7811a"
+            },
+            {
+              "text": "⇵",
+              "color": "#f38710"
+            },
+            {
+              "text": "] ",
+              "color": "#d7811a"
+            },
+            {
+              "text": "Weigh Thy Sin",
+              "color": "#f38710",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[⇵] Weigh Thy Sin",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Obs",
+              "italic": true
+            },
+            {
+              "text": "s",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": "erve, jud",
+              "italic": true
+            },
+            {
+              "text": "v",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": "ge, d",
+              "italic": true
+            },
+            {
+              "text": "v",
+              "italic": true,
+              "obfuscated": true,
+              "color": "#c01c28"
+            },
+            {
+              "text": "etain.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You deal "
+            },
+            {
+              "text": "no damage",
+              "color": "#c01c28"
+            },
+            {
+              "text": " to "
+            },
+            {
+              "text": "players",
+              "color": "#c01c28"
+            },
+            {
+              "text": ", applying "
+            },
+            {
+              "text": "Observed",
+              "color": "#c01c28"
+            },
+            {
+              "text": " instead.\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " When Observed players deal damage, they gain stacks of "
+            },
+            {
+              "text": "Judged",
+              "color": "#c01c28"
+            },
+            {
+              "text": " for "
+            },
+            {
+              "text": "Observed's",
+              "color": "#c01c28"
+            },
+            {
+              "text": " duration."
+            }
+          ],
+          "description_plain": "Obsserve, judvge, dvetain.\n◆ You deal no damage to players, applying Observed instead.\n◆ When Observed players deal damage, they gain stacks of Judged for Observed's duration.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/mob_effect/slowness.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Sins of Mankind",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Your ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Observed (0:06)",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " status can only be inflicted on ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "one player",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " at a time.",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Every time a player with ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Observed",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " deals damage, they gain a ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Judged",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " stack.",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Upon reaching ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Judged III",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": ", ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "detain",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " the victim, teleporting you and them into ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "👁 Limbo",
+                  "color": "#c01c28",
+                  "underlined": true
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Sins of Mankind\n» Your Observed (0:06) status can only be inflicted on one player at a time.\n» Every time a player with Observed deals damage, they gain a Judged stack.\n» Upon reaching Judged III, detain the victim, teleporting you and them into 👁 Limbo."
+            }
+          ],
+          "source_file": "data/aromaveil_monolith/powers/weigh.json"
+        },
+        {
+          "id": "aromaveil-monolith-limbodesc",
+          "resource_id": "aromaveil_monolith:limbodesc",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Depths of Darkness",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Depths of Darkness",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "A world reaved of light.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "👁 Limbo",
+              "underlined": true,
+              "color": "#c01c28"
+            },
+            {
+              "text": " is a plane beyond reality that impairs one's vision greatly and "
+            },
+            {
+              "text": "isolates",
+              "color": "#c01c28"
+            },
+            {
+              "text": " anyone within.\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can deal damage to players in "
+            },
+            {
+              "text": "👁 Limbo",
+              "underlined": true,
+              "color": "#c01c28"
+            },
+            {
+              "text": "; so can "
+            },
+            {
+              "text": "Fractures",
+              "color": "#c01c28"
+            },
+            {
+              "text": ".\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can fly indefinitely in "
+            },
+            {
+              "text": "👁 Limbo",
+              "underlined": true,
+              "color": "#c01c28"
+            },
+            {
+              "text": " outside of combat."
+            }
+          ],
+          "description_plain": "A world reaved of light.\n◆ 👁 Limbo is a plane beyond reality that impairs one's vision greatly and isolates anyone within.\n◆ You can deal damage to players in 👁 Limbo; so can Fractures.\n◆ You can fly indefinitely in 👁 Limbo outside of combat.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[*]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/star.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Maw of the Abyss",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " Entities in ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "👁 Limbo",
+                  "color": "#c01c28",
+                  "underlined": true
+                },
+                {
+                  "text": " may not interact with those ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "outside",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": ", and vice versa.",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "👁 Limbo",
+                  "color": "#c01c28",
+                  "underlined": true
+                },
+                {
+                  "text": " can be escaped by ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "dying",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " or ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "killing a Monolith",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "\n\n",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "♦ Primordial Fear",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " Mobs never target you in ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "👁 Limbo",
+                  "color": "#c01c28",
+                  "underlined": true
+                },
+                {
+                  "text": ", choosing other players instead.",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Maw of the Abyss\n» Entities in 👁 Limbo may not interact with those outside, and vice versa.\n» 👁 Limbo can be escaped by dying or killing a Monolith.\n\n\n♦ Primordial Fear\n» Mobs never target you in 👁 Limbo, choosing other players instead."
+            },
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/mob_effect/strength.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Sparks of Treachery",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " Non-player entities in ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "👁 Limbo",
+                  "color": "#c01c28",
+                  "underlined": true
+                },
+                {
+                  "text": " have greatly increased ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "Attack Damage",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "& Movement Speed",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " and take ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "halved",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " damage.",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Sparks of Treachery\n» Non-player entities in 👁 Limbo have greatly increased Attack Damage & Movement Speed and take halved damage."
+            }
+          ],
+          "source_file": "data/aromaveil_monolith/powers/limbodesc.json"
+        },
+        {
+          "id": "aromaveil-monolith-shift",
+          "resource_id": "aromaveil_monolith:shift",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Stygian Shift",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Stygian Shift",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Me",
+              "italic": true
+            },
+            {
+              "text": "v",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": "ld i",
+              "italic": true
+            },
+            {
+              "text": "v",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": "nto Li",
+              "italic": true
+            },
+            {
+              "text": "v",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": "mbo.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can enter and leave "
+            },
+            {
+              "text": "Limbo",
+              "color": "#c01c28"
+            },
+            {
+              "text": " at will."
+            }
+          ],
+          "description_plain": "Mevld ivnto Livmbo.\n◆ You can enter and leave Limbo at will.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/active.png",
+              "text": [
+                {
+                  "text": ""
+                },
+                {
+                  "text": "♦ Border of Veil and Reality",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Press ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "[",
+                  "color": "#77767b"
+                },
+                {
+                  "keybind": "key.origins.primary_active",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "]",
+                  "color": "#77767b"
+                },
+                {
+                  "text": " to enter or leave ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "👁 Limbo",
+                  "color": "#c01c28",
+                  "underlined": true
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Detained",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " players will ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "leave",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " with you.",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "\n\n",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "♦ Black Hole",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " "
+                },
+                {
+                  "text": "Mobs",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " near you will ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "enter",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": " with you if you're ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "sneaking",
+                  "color": "#c01c28"
+                },
+                {
+                  "text": ".",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Border of Veil and Reality\n» Press [G] to enter or leave 👁 Limbo.\n» Detained players will leave with you.\n\n\n♦ Black Hole\n» Mobs near you will enter with you if you're sneaking."
+            }
+          ],
+          "source_file": "data/aromaveil_monolith/powers/shift.json"
+        },
+        {
+          "id": "aromaveil-monolith-darkimmune",
+          "resource_id": "aromaveil_monolith:darkimmune",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Unbroken Clarity",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Unbroken Clarity",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Da",
+              "italic": true
+            },
+            {
+              "text": "v",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": "rkness is",
+              "italic": true
+            },
+            {
+              "text": "x",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": " no ob",
+              "italic": true
+            },
+            {
+              "text": "v",
+              "italic": true,
+              "color": "#c01c28",
+              "obfuscated": true
+            },
+            {
+              "text": "stacle.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You are immune to "
+            },
+            {
+              "text": "Darkness",
+              "color": "#c01c28"
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "Blindness",
+              "color": "#c01c28"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "description_plain": "Davrkness isx no obvstacle.\n◆ You are immune to Darkness and Blindness.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_monolith/powers/darkimmune.json"
+        },
+        {
+          "id": "aromaveil-monolith-credits",
+          "resource_id": "aromaveil_monolith:credits",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#e99aa8"
+            },
+            {
+              "text": "❤",
+              "color": "#f56dc8"
+            },
+            {
+              "text": "]",
+              "color": "#e99aa8"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Credits",
+              "color": "#f56dc8",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[❤] Credits",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "-",
+              "color": "#f56dc8"
+            },
+            {
+              "text": " Made by "
+            },
+            {
+              "text": "@aromaveil",
+              "color": "#f56dc8"
+            }
+          ],
+          "description_plain": "- Made by @aromaveil",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_monolith/powers/credits.json"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "aromaveil-sylphean-sylphean",
+      "name": "Sylphean",
+      "description": [
+        {
+          "text": ""
+        },
+        {
+          "text": "☁ Playstyle: Aerial",
+          "color": "#62c6ea"
+        },
+        {
+          "text": "\nPeaceful birds in tune with nature, the Sylphean soar across forest and plain."
+        }
+      ],
+      "description_plain": "☁ Playstyle: Aerial\nPeaceful birds in tune with nature, the Sylphean soar across forest and plain.",
+      "color": "#ffffff",
+      "icon": null,
+      "categories": [],
+      "added": null,
+      "updated": null,
+      "author": null,
+      "source": "aromaveil_sylphean",
+      "resource_id": "aromaveil_sylphean:sylphean",
+      "datapack": "aromaveil_sylphean",
+      "source_file": "data/aromaveil_sylphean/origins/sylphean.json",
+      "powers": [
+        {
+          "id": "aromaveil-sylphean-carrier",
+          "resource_id": "aromaveil_sylphean:carrier",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#d7811a"
+            },
+            {
+              "text": "⇵",
+              "color": "#f38710"
+            },
+            {
+              "text": "] ",
+              "color": "#d7811a"
+            },
+            {
+              "text": "Aerie Passenger",
+              "color": "#f38710",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[⇵] Aerie Passenger",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Your wings are broad enough to shelter those who travel alongside you.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You have innate "
+            },
+            {
+              "text": "elytra flight",
+              "color": "#62c6ea"
+            },
+            {
+              "text": ".\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " One player",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " can mount you to ride along with you."
+            }
+          ],
+          "description_plain": "Your wings are broad enough to shelter those who travel alongside you.\n◆ You have innate elytra flight.\n◆ One player can mount you to ride along with you.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_sylphean/powers/carrier.json"
+        },
+        {
+          "id": "aromaveil-sylphean-updraft",
+          "resource_id": "aromaveil_sylphean:updraft",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Updraft",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Updraft",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Your wings catch the currents, carrying you ever further through the skies.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You may propel yourself while flying with your elytra."
+            }
+          ],
+          "description_plain": "Your wings catch the currents, carrying you ever further through the skies.\n◆ You may propel yourself while flying with your elytra.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/active.png",
+              "text": [
+                {
+                  "text": "♦ Aerodynamics",
+                  "color": "#62a0ea"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " Hold ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "[",
+                  "color": "#555555"
+                },
+                {
+                  "keybind": "key.sprint",
+                  "color": "#3584e4"
+                },
+                {
+                  "text": "]",
+                  "color": "#555555"
+                },
+                {
+                  "text": " while airborne to ride the wind.",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Aerodynamics\n» Hold [Ctrl] while airborne to ride the wind."
+            }
+          ],
+          "source_file": "data/aromaveil_sylphean/powers/updraft.json"
+        },
+        {
+          "id": "aromaveil-sylphean-invul",
+          "resource_id": "aromaveil_sylphean:invul",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Gentle Descent",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Gentle Descent",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "The wind cushions your wings, shielding you from even the harshest collisions.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You are immune to "
+            },
+            {
+              "text": "kinetic",
+              "color": "#3584e4"
+            },
+            {
+              "text": " damage."
+            }
+          ],
+          "description_plain": "The wind cushions your wings, shielding you from even the harshest collisions.\n◆ You are immune to kinetic damage.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_sylphean/powers/invul.json"
+        },
+        {
+          "id": "aromaveil-sylphean-verdant",
+          "resource_id": "aromaveil_sylphean:verdant",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#d7811a"
+            },
+            {
+              "text": "⇵",
+              "color": "#f38710"
+            },
+            {
+              "text": "] ",
+              "color": "#d7811a"
+            },
+            {
+              "text": "Verdant Plumage",
+              "color": "#f38710",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[⇵] Verdant Plumage",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Every seed, fruit and harvest carried upon your wings makes your plumage a little sturdier.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " Your "
+            },
+            {
+              "text": "defense",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " is increased for each "
+            },
+            {
+              "text": "unique crop",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " you carry.\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " Conversely, you take "
+            },
+            {
+              "text": "more damage",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " if you have "
+            },
+            {
+              "text": "none",
+              "color": "#62c6ea"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "description_plain": "Every seed, fruit and harvest carried upon your wings makes your plumage a little sturdier.\n◆ Your defense is increased for each unique crop you carry.\n◆ Conversely, you take more damage if you have none.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_sylphean/powers/verdant.json"
+        },
+        {
+          "id": "aromaveil-sylphean-woodland",
+          "resource_id": "aromaveil_sylphean:woodland",
+          "name": [
+            {
+              "text": ""
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Friend of the Forest",
+              "color": "#00f422"
+            }
+          ],
+          "name_plain": "[▲] Friend of the Forest",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "The forest canopy's breeze feels familiar, intimately so.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " Gain "
+            },
+            {
+              "text": "+30%  Flight Speed",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " while in forest biomes."
+            }
+          ],
+          "description_plain": "The forest canopy's breeze feels familiar, intimately so.\n◆ Gain +30%  Flight Speed while in forest biomes.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_sylphean/powers/woodland.json"
+        },
+        {
+          "id": "aromaveil-sylphean-flockheart",
+          "resource_id": "aromaveil_sylphean:flockheart",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#57bf40"
+            },
+            {
+              "text": "▲",
+              "color": "#00f422"
+            },
+            {
+              "text": "] ",
+              "color": "#57bf40"
+            },
+            {
+              "text": "Flockheart",
+              "color": "#00f422",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▲] Flockheart",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Even the brightest wings must sometimes fold so that another may soar.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can sacrifice your "
+            },
+            {
+              "text": "natural regen",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " to "
+            },
+            {
+              "text": "heal",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " other players nearby."
+            },
+            {
+              "text": "\n◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " This ability's "
+            },
+            {
+              "text": "cooldown",
+              "color": "#62c6ea"
+            },
+            {
+              "text": " scales with "
+            },
+            {
+              "text": "time spent healing",
+              "color": "#62c6ea"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "description_plain": "Even the brightest wings must sometimes fold so that another may soar.\n◆ You can sacrifice your natural regen to heal other players nearby.\n◆ This ability's cooldown scales with time spent healing.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/active.png",
+              "text": [
+                {
+                  "text": "♦ Kindness",
+                  "color": "#62a0ea"
+                },
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "»",
+                  "color": "#3d3846"
+                },
+                {
+                  "text": " Press ",
+                  "color": "#c0bfbc"
+                },
+                {
+                  "text": "[",
+                  "color": "#555555"
+                },
+                {
+                  "keybind": "key.origins.secondary_active",
+                  "color": "#3584e4"
+                },
+                {
+                  "text": "]",
+                  "color": "#555555"
+                },
+                {
+                  "text": " to toggle.",
+                  "color": "#c0bfbc"
+                }
+              ],
+              "text_plain": "♦ Kindness\n» Press [V] to toggle."
+            }
+          ],
+          "source_file": "data/aromaveil_sylphean/powers/flockheart.json"
+        },
+        {
+          "id": "aromaveil-sylphean-chest",
+          "resource_id": "aromaveil_sylphean:chest",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#bf4040"
+            },
+            {
+              "text": "▼",
+              "color": "#d51010"
+            },
+            {
+              "text": "] ",
+              "color": "#bf4040"
+            },
+            {
+              "text": "Too Heavy",
+              "color": "#d51010",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[▼] Too Heavy",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Your frail body hardly supports armor's weight.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You can't wear a "
+            },
+            {
+              "text": "chestplate",
+              "color": "#62c6ea"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "description_plain": "Your frail body hardly supports armor's weight.\n◆ You can't wear a chestplate.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_sylphean/powers/chest.json"
+        },
+        {
+          "id": "aromaveil-sylphean-credits",
+          "resource_id": "aromaveil_sylphean:credits",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#e99aa8"
+            },
+            {
+              "text": "❤",
+              "color": "#f56dc8"
+            },
+            {
+              "text": "]",
+              "color": "#e99aa8"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Credits",
+              "color": "#f56dc8",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[❤] Credits",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "-",
+              "color": "#f56dc8"
+            },
+            {
+              "text": " Made by "
+            },
+            {
+              "text": "@aromaveil",
+              "color": "#f56dc8"
+            }
+          ],
+          "description_plain": "- Made by @aromaveil",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_sylphean/powers/credits.json"
         }
       ],
       "notes": []

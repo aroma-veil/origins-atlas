@@ -17,13 +17,15 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path, PurePosixPath
 
 import publish
-from generate import ROOT, load, load_document, merge, slug, tag_color
+from generate import MC_COLORS, ROOT, load, load_document, merge, slug, tag_color
+from tips_markdown import render as render_markdown
 
 SCRIPTS = ROOT / "scripts"
 UI = SCRIPTS / "admin_ui"
 WORK = ROOT / ".admin"          # uploaded datapacks, not committed
 TOKEN = secrets.token_urlsafe(24)
 LOCK = threading.Lock()
+MAX_TIPS = 20_000
 MAX_BODY = 200 * 1024 * 1024
 SYMBOLS = {"[i]", "[*]", "[a]"}
 
@@ -66,10 +68,11 @@ def state():
     return {
         "token": TOKEN,
         "github": publish.public_config(),
+        "colors": MC_COLORS,
         "has_source": (WORK / "source").is_dir(),
         "origins": [{
             "resource_id": o["resource_id"], "name": o["name"], "id": o["id"],
-            "powers": len(o["powers"]), "custom": o["resource_id"] in custom,
+            "powers": len(o["powers"]), "tips": o.get("tips", ""), "custom": o["resource_id"] in custom,
             "removed": o["resource_id"] in removed,
             "tags": [{"name": t, "color": tag_color(t)} for t in o["tags"]],
         } for o in sorted(everything, key=lambda o: o["name"].lower())],
@@ -94,6 +97,20 @@ def set_tags(body):
     known(body["resource_id"])
     data = metadata()
     data["origins"].setdefault(body["resource_id"], {})["tags"] = clean_tags(body["tags"])
+    save_json(ROOT / "data" / "metadata.json", data)
+
+
+def set_tips(body):
+    known(body["resource_id"])
+    text = str(body.get("tips", "")).replace("\r\n", "\n").strip("\n").rstrip()
+    if len(text) > MAX_TIPS:
+        raise ValueError(f"Tips are limited to {MAX_TIPS} characters.")
+    data = metadata()
+    entry = data["origins"].setdefault(body["resource_id"], {})
+    if text:
+        entry["tips"] = text
+    else:
+        entry.pop("tips", None)
     save_json(ROOT / "data" / "metadata.json", data)
 
 
@@ -252,7 +269,8 @@ class Handler(SimpleHTTPRequestHandler):
     def do_POST(self):
         if not self.local() or self.headers.get("X-Atlas-Token") != TOKEN:
             return self.reply(403, {"error": "Reload the admin page and try again."})
-        actions = {"/api/tags": set_tags, "/api/add": add_origin, "/api/remove": remove_origin,
+        actions = {"/api/tags": set_tags, "/api/tips": set_tips, "/api/preview": None,
+                   "/api/add": add_origin, "/api/remove": remove_origin,
                    "/api/restore": restore_origin, "/api/upload": upload, "/api/run": None,
                    "/api/github": publish.save_config, "/api/publish": None}
         if self.path not in actions:
@@ -262,6 +280,8 @@ class Handler(SimpleHTTPRequestHandler):
             if not 0 <= length <= MAX_BODY:
                 raise ValueError("The selected folder is too large.")
             body = json.loads(self.rfile.read(length) or b"{}")
+            if self.path == "/api/preview":  # changes nothing, so no rebuild
+                return self.reply(200, {"html": render_markdown(str(body.get("tips", ""))[:MAX_TIPS], MC_COLORS)})
             with LOCK:
                 if self.path == "/api/run":
                     log = build()

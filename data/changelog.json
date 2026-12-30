@@ -1,13 +1,25 @@
 {
-  "entries": {},
+  "entries": {
+    "2026-12-30": {
+      "added": {
+        "aromaveil_fracture:fracture": "Fracture",
+        "aromaveil_monolith:monolith": "Monolith",
+        "aromaveil_sylphean:sylphean": "Sylphean"
+      },
+      "removed": {}
+    }
+  },
   "known": {
     "aerodine:aero": "Aerodine",
     "aeromancer:aeromancer": "Aeromancer",
     "ari_vespa:vespa": "Vespa",
+    "aromaveil_fracture:fracture": "Fracture",
     "aromaveil_hotshot:hotshot": "Hotshot",
     "aromaveil_kamuro:kamuro": "Kamuro",
     "aromaveil_lost:lost": "The Lost",
+    "aromaveil_monolith:monolith": "Monolith",
     "aromaveil_prismic:prismic": "Prismic",
+    "aromaveil_sylphean:sylphean": "Sylphean",
     "aromaveil_tellurgist:tellurgist": "Tellurgist",
     "chaplain:chaplain": "Chaplain",
     "drifter:drifter": "Drifter",

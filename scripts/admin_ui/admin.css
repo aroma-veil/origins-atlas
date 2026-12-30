@@ -24,3 +24,10 @@ fieldset { border: 1px solid var(--border); border-radius: 4px; margin: 10px 0; 
 @media (max-width: 640px) { #list li { grid-template-columns: 1fr auto; } #list .tags { grid-column: 1 / -1; grid-row: 2; } }
 .publish { margin-top: 10px; }
 #message { flex: 1; min-width: 200px; }
+dialog { width: min(760px, 94vw); max-height: 92vh; color: var(--text); background: var(--bg-2);
+  border: 1px solid var(--border); border-radius: 4px; padding: 20px; }
+dialog::backdrop { background: rgb(0 0 0 / .65); }
+.toolbar { gap: 6px; margin-bottom: 8px; }
+#tips-text { width: 100%; resize: vertical; font-family: ui-monospace, Consolas, monospace; }
+#preview { border: 1px dashed var(--border); padding: 0 12px; margin-bottom: 10px; }
+#tips-error { color: #e59a9a; }

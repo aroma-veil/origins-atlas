@@ -61,19 +61,23 @@
         "Mobility",
         "Pyrophobic",
         "Reduced HP"
-      ]
+      ],
+      "tips": "- Aerodine is a very fast Origin, but needs to eat a lot to keep its speed. The *Assimilation* enchantment can assist with this."
     },
     "aeromancer:aeromancer": {
       "tags": [
         "Versatile",
         "Form-Changer"
-      ]
+      ],
+      "tips": "- This Origin is going through rebalancing. Pick it if you're ready for periodic reworks that may alter the way the Origin plays out.\n- Aeromancer's Rain form is a death sentence for aerial Origins and other players whose strategy involves flying high up, for they will be struck down with lightning soon after."
     },
     "chaplain:chaplain": {
       "tags": [
         "Support",
-        "Item Upgrades"
-      ]
+        "Item Upgrades",
+        "Healer"
+      ],
+      "tips": "- The Chaplain is, most importantly, a support Origin. Don't rush into battle recklessly.\n- *Consecration* adds Smite levels even to weapons that don't have the enchantment, making it particularly useful against the undead (whether players or mobs)."
     },
     "tetherchrysalis:chrysalis": {
       "tags": [
@@ -99,7 +103,8 @@
     "embereyed:eyed": {
       "tags": [
         "Mobility",
-        "Reduced Armor"
+        "Reduced Armor",
+        "\"Dimensional\""
       ]
     },
     "gale:silk": {
@@ -129,7 +134,8 @@
         "Mobility",
         "Armor Breaker",
         "Armor-Bypassing Damage"
-      ]
+      ],
+      "tips": "- Hotshot can use its bullets to perform a rocket jump, giving it temporary slow falling. Use this to land hits in the air.\n- The faster you max out your Flair, the faster you can get to your Turboblaze state.\n- Beware of damage while reloading; being hurt during a reload greatly damages your armor."
     },
     "icari:fell": {
       "tags": [
@@ -142,14 +148,16 @@
       "tags": [
         "Combat",
         "Firework Specialist"
-      ]
+      ],
+      "tips": "- Similar to Hotshot, Kamuro can also rocket-jump with fireworks and benefits from airborne hits.\n- Kamuro is an origin oriented around mob-killing more than anything; it excels vs waves of mobs, but not so much vs players."
     },
     "kiyotsune:kiyotsune": {
       "tags": [
         "Mobility",
         "Snow Lover",
         "Combat"
-      ]
+      ],
+      "tips": "- Kiyotsune converts its movement speed into attack damage. Fight it on snowy terrain and you might die in 3-4 hits.\n- It can reach speeds equivalent to Speed VII when running across snowy terrain."
     },
     "skitt:curlz": {
       "tags": [
@@ -174,13 +182,15 @@
       "tags": [
         "Mobility",
         "Aerial"
-      ]
+      ],
+      "tips": "- This Origin can use fireworks unlike some aerial Origins. It is slightly less convenient to use than Sparrow or Sylphean; if you want an easier time, pick those.\n- It can reflect *any* lightning damage, not just vanilla's lightning bolts in particular."
     },
     "vsawtooth:sawtooth": {
       "tags": [
         "Combat",
         "Aquatic"
-      ]
+      ],
+      "tips": "- This Origin will be reworked soon. You will likely suffer playing it before the rework comes."
     },
     "lumisparrow:sparrow": {
       "tags": [
@@ -207,7 +217,8 @@
         "Combat",
         "Undead",
         "Armor-Bypassing Damage"
-      ]
+      ],
+      "tips": "- Your life is to be thrown away. The faster you die, the faster you enter your wisp form.\n- Leather armor can negate your damage."
     },
     "ari_vespa:vespa": {
       "tags": [
@@ -218,6 +229,29 @@
     "wandrian:wandrian": {
       "tags": [
         "Mobility"
+      ]
+    },
+    "aromaveil_sylphean:sylphean": {
+      "tags": [
+        "Mobility",
+        "Aerial",
+        "Healer"
+      ]
+    },
+    "aromaveil_fracture:fracture": {
+      "tags": [
+        "Spectator-Like",
+        "Mobility",
+        "Undead"
+      ]
+    },
+    "aromaveil_monolith:monolith": {
+      "tags": [
+        "Combat",
+        "Mobility",
+        "Undead",
+        "Crowd Control",
+        "\"Dimensional\""
       ]
     }
   },
