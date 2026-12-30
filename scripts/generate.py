@@ -326,6 +326,7 @@ def origin_page(origin, stamp):
         marker=MARKER,
         title=escape(origin["name"]),
         summary=mc_text_html(origin["description"]),
+        description=escape(" ".join(origin["description_plain"].split())),
         color=escape(accent(origin)),
         icon=icon_html(origin, "../", 72),
         categories=chips(origin["tags"]),
