@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin · Badlands SMP</title>
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="stylesheet" href="/scripts/admin_ui/admin.css">
+</head>
+<body>
+<header class="site"><span class="brand">Badlands SMP · Admin</span>
+<nav><a href="/index.html" target="_blank">View site</a></nav></header>
+<main>
+  <p id="status" role="status"></p>
+
+  <section>
+    <h2>Datapacks</h2>
+    <div class="row">
+      <label class="button">Choose datapacks folder<input id="folder" type="file" webkitdirectory multiple hidden></label>
+      <button type="button" id="run" disabled>Run crawler and generator</button>
+      <span id="source" class="muted">No folder chosen</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publish to GitHub</h2>
+    <details id="settings">
+      <summary>GitHub settings <span id="token-state" class="muted"></span></summary>
+      <form id="github">
+        <label>Repository <input name="repository" type="url" required></label>
+        <label>Branch <input name="branch" required></label>
+        <label>Commit author name <input name="name"></label>
+        <label>Commit author email <input name="email" type="email"></label>
+        <label>Access token <input name="token" type="password" autocomplete="off"></label>
+        <p class="muted">Use a fine-grained token limited to this repository, with "Contents: Read and write".
+          It is saved in your home folder, outside the project, and is never shown again.</p>
+        <div class="row">
+          <button type="submit">Save settings</button>
+          <button type="button" id="forget">Forget token</button>
+        </div>
+      </form>
+    </details>
+    <div class="row publish">
+      <input id="message" value="Update origins" aria-label="Commit message">
+      <button type="button" id="publish">Publish</button>
+    </div>
+  </section>
+
+  <pre id="log" hidden></pre>
+
+  <section>
+    <details id="adding">
+      <summary>Add an origin by hand</summary>
+      <form id="add">
+        <label>Name <input name="name" required></label>
+        <label>Description <textarea name="description" rows="2"></textarea></label>
+        <label>Tags, separated by commas <input name="tags"></label>
+        <div id="powers"></div>
+        <div class="row">
+          <button type="button" id="add-power">Add a power</button>
+          <button type="submit">Save origin</button>
+        </div>
+      </form>
+    </details>
+  </section>
+
+  <section>
+    <h2>Origins</h2>
+    <label class="sr" for="find">Find an origin or tag</label>
+    <input id="find" type="search" placeholder="Find by name or tag…">
+    <p class="muted">Type a tag and press Enter. Changes are saved and the site is rebuilt at once.</p>
+    <datalist id="known-tags"></datalist>
+    <ul id="list"></ul>
+  </section>
+</main>
+<template id="power">
+  <fieldset>
+    <label>Power name <input data-field="name"></label>
+    <label>Power description <textarea data-field="description" rows="2"></textarea></label>
+    <div class="row">
+      <label>Badge <select data-field="badge"><option value="">None</option><option value="[i]">[i] Information</option><option value="[*]">[*] Star</option><option value="[a]">[a] Active</option></select></label>
+      <label><input type="checkbox" data-field="drawback"> Drawback</label>
+      <button type="button" data-remove>Remove power</button>
+    </div>
+  </fieldset>
+</template>
+<script src="/scripts/admin_ui/admin.js"></script>
+</body>
+</html>

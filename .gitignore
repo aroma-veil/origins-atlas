@@ -3,7 +3,4 @@ __pycache__/
 datapacks/
 .admin/
 sample_datapacks/
-scripts/publish.py
-scripts/admin_ui/
-scripts/admin.py
 .env
