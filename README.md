@@ -1,6 +1,6 @@
 # Badlands SMP
 
-A static catalogue of the Origins on the server. Python 3.10+, no dependencies.
+A static catalogue of Origins (for the Minecraft mod). Python 3.10+, no dependencies.
 
 ## Admin panel
 
