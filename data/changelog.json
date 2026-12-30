@@ -3,6 +3,7 @@
     "2026-12-30": {
       "added": {
         "aromaveil_fracture:fracture": "Fracture",
+        "aromaveil_fracture:guilty": "Guilty",
         "aromaveil_monolith:monolith": "Monolith",
         "aromaveil_sylphean:sylphean": "Sylphean"
       },
@@ -14,6 +15,7 @@
     "aeromancer:aeromancer": "Aeromancer",
     "ari_vespa:vespa": "Vespa",
     "aromaveil_fracture:fracture": "Fracture",
+    "aromaveil_fracture:guilty": "Guilty",
     "aromaveil_hotshot:hotshot": "Hotshot",
     "aromaveil_kamuro:kamuro": "Kamuro",
     "aromaveil_lost:lost": "The Lost",

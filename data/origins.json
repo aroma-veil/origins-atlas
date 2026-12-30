@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated": "2026-12-30",
   "datapacks_scanned": 28,
-  "origin_count": 28,
+  "origin_count": 29,
   "origins": [
     {
       "id": "aerodine-aero",
@@ -7860,6 +7860,143 @@
           "color": null,
           "badges": [],
           "source_file": "data/aromaveil_fracture/powers/smite.json"
+        },
+        {
+          "id": "aromaveil-fracture-credits",
+          "resource_id": "aromaveil_fracture:credits",
+          "name": [
+            {
+              "text": "",
+              "underlined": false
+            },
+            {
+              "text": "[",
+              "color": "#e99aa8"
+            },
+            {
+              "text": "❤",
+              "color": "#f56dc8"
+            },
+            {
+              "text": "]",
+              "color": "#e99aa8"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Credits",
+              "color": "#f56dc8",
+              "underlined": true
+            }
+          ],
+          "name_plain": "[❤] Credits",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "-",
+              "color": "#f56dc8"
+            },
+            {
+              "text": " Made by "
+            },
+            {
+              "text": "@aromaveil",
+              "color": "#f56dc8"
+            }
+          ],
+          "description_plain": "- Made by @aromaveil",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_fracture/powers/credits.json"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "aromaveil-fracture-guilty",
+      "name": "Guilty",
+      "description": [
+        {
+          "text": ""
+        },
+        {
+          "text": "☠ Playstyle: \"Human\"",
+          "color": "#ff8934"
+        },
+        {
+          "text": "\nEvading a Monolith's judgment comes with consequences. Succumb to your injury and the Veil's wardens will claim you."
+        }
+      ],
+      "description_plain": "☠ Playstyle: \"Human\"\nEvading a Monolith's judgment comes with consequences. Succumb to your injury and the Veil's wardens will claim you.",
+      "color": "#ffffff",
+      "icon": null,
+      "categories": [],
+      "added": null,
+      "updated": null,
+      "author": null,
+      "source": "aromaveil_fracture",
+      "resource_id": "aromaveil_fracture:guilty",
+      "datapack": "aromaveil_fracture",
+      "source_file": "data/aromaveil_fracture/origins/guilty.json",
+      "powers": [
+        {
+          "id": "aromaveil-fracture-death",
+          "resource_id": "aromaveil_fracture:death",
+          "name": [
+            {
+              "text": ""
+            },
+            {
+              "text": "[",
+              "color": "#d7811a"
+            },
+            {
+              "text": "⇵",
+              "color": "#f38710"
+            },
+            {
+              "text": "] ",
+              "color": "#d7811a"
+            },
+            {
+              "text": "Precipice of Death",
+              "color": "#f38710"
+            }
+          ],
+          "name_plain": "[⇵] Precipice of Death",
+          "description": [
+            {
+              "text": ""
+            },
+            {
+              "text": "Your fate is preordained.",
+              "italic": true
+            },
+            {
+              "text": "\n"
+            },
+            {
+              "text": "◆",
+              "color": "#ffffff"
+            },
+            {
+              "text": " You will turn to a "
+            },
+            {
+              "text": "Fracture",
+              "color": "#c01c28"
+            },
+            {
+              "text": " on your first death."
+            }
+          ],
+          "description_plain": "Your fate is preordained.\n◆ You will turn to a Fracture on your first death.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/aromaveil_fracture/powers/death.json"
         },
         {
           "id": "aromaveil-fracture-credits",

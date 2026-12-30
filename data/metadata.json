@@ -216,7 +216,8 @@
       "tags": [
         "Combat",
         "Undead",
-        "Armor-Bypassing Damage"
+        "Armor-Bypassing Damage",
+        "Suicidal"
       ],
       "tips": "- Your life is to be thrown away. The faster you die, the faster you enter your wisp form.\n- Leather armor can negate your damage."
     },
@@ -252,6 +253,11 @@
         "Undead",
         "Crowd Control",
         "\"Dimensional\""
+      ]
+    },
+    "aromaveil_fracture:guilty": {
+      "tags": [
+        "Suicidal"
       ]
     }
   },
