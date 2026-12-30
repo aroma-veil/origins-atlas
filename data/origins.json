@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "generated": "2026-12-30",
-  "datapacks_scanned": 28,
-  "origin_count": 29,
+  "datapacks_scanned": 29,
+  "origin_count": 30,
   "origins": [
     {
       "id": "aerodine-aero",
@@ -3597,6 +3597,372 @@
       "notes": []
     },
     {
+      "id": "dorweird-dorweird",
+      "name": "Dorweird",
+      "description": "The threads within the space, wound tight; I can pierce their glass like moon's pale-light.",
+      "description_plain": "The threads within the space, wound tight; I can pierce their glass like moon's pale-light.",
+      "color": "#ffffff",
+      "icon": null,
+      "categories": [],
+      "added": null,
+      "updated": null,
+      "author": null,
+      "source": "Dorweird",
+      "resource_id": "dorweird:dorweird",
+      "datapack": "Dorweird",
+      "source_file": "data/dorweird/origins/dorweird.json",
+      "powers": [
+        {
+          "id": "dorweird-unfurl",
+          "resource_id": "dorweird:unfurl",
+          "name": {
+            "text": "Opus",
+            "color": "#b185ff"
+          },
+          "name_plain": "Opus",
+          "description": [
+            {
+              "text": "You can conjure two bursts of sparks, leaving them swirling where you aim. They await each other, bridging the folds of space in which they sit when both released."
+            }
+          ],
+          "description_plain": "You can conjure two bursts of sparks, leaving them swirling where you aim. They await each other, bridging the folds of space in which they sit when both released.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/active.png",
+              "text": [
+                {
+                  "text": "Spawn an "
+                },
+                {
+                  "text": "Opus",
+                  "color": "#b185ff"
+                },
+                {
+                  "text": " with ["
+                },
+                {
+                  "keybind": "key.origins.primary_active",
+                  "color": "#b185ff"
+                },
+                {
+                  "text": " + "
+                },
+                {
+                  "keybind": "key.attack",
+                  "color": "#b185ff"
+                },
+                {
+                  "text": "], or ["
+                },
+                {
+                  "keybind": "key.origins.primary_active",
+                  "color": "#C1FF17"
+                },
+                {
+                  "text": " + "
+                },
+                {
+                  "keybind": "key.use",
+                  "color": "#C1FF17"
+                },
+                {
+                  "text": "]."
+                }
+              ],
+              "text_plain": "Spawn an Opus with [G + Left Click], or [G + Right Click]."
+            },
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/item/ender_eye.png",
+              "text": [
+                {
+                  "text": "Your "
+                },
+                {
+                  "text": "Opuses",
+                  "color": "#b185ff"
+                },
+                {
+                  "text": " cost 1/8th of your "
+                },
+                {
+                  "text": "Cosmoferrum",
+                  "color": "#C1FF17"
+                },
+                {
+                  "text": " to conjure."
+                }
+              ],
+              "text_plain": "Your Opuses cost 1/8th of your Cosmoferrum to conjure."
+            }
+          ],
+          "source_file": "data/dorweird/powers/unfurl.json"
+        },
+        {
+          "id": "dorweird-magnetized",
+          "resource_id": "dorweird:magnetized",
+          "name": {
+            "text": "Magnetized",
+            "color": "gold"
+          },
+          "name_plain": "Magnetized",
+          "description": [
+            {
+              "text": "Conjuring an "
+            },
+            {
+              "text": "Opus",
+              "color": "#b185ff"
+            },
+            {
+              "text": " while holding a compass will deliver it there instead."
+            }
+          ],
+          "description_plain": "Conjuring an Opus while holding a compass will deliver it there instead.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/item/compass_04.png",
+              "text": [
+                {
+                  "text": "This works for regular Compasses, Lodestone Compasses, and Recovery Compasses."
+                }
+              ],
+              "text_plain": "This works for regular Compasses, Lodestone Compasses, and Recovery Compasses."
+            }
+          ],
+          "source_file": "data/dorweird/powers/magnetized.json"
+        },
+        {
+          "id": "dorweird-cosmoferrum",
+          "resource_id": "dorweird:cosmoferrum",
+          "name": {
+            "text": "Cosmoferrum",
+            "color": "#C1FF17"
+          },
+          "name_plain": "Cosmoferrum",
+          "description": [
+            {
+              "text": "You body naturally process a substance called "
+            },
+            {
+              "text": "Cosmoferrum,",
+              "color": "#C1FF17"
+            },
+            {
+              "text": " gained slowly while walking, and in bursts of 1/8th of your bar when creatures enter your "
+            },
+            {
+              "text": "Opuses.",
+              "color": "#b185ff"
+            }
+          ],
+          "description_plain": "You body naturally process a substance called Cosmoferrum, gained slowly while walking, and in bursts of 1/8th of your bar when creatures enter your Opuses.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/item/iron_sword.png",
+              "text": [
+                {
+                  "text": "Cosmoferrum",
+                  "color": "#C1FF17"
+                },
+                {
+                  "text": " drains both when you are attacked, and when you land attacks."
+                }
+              ],
+              "text_plain": "Cosmoferrum drains both when you are attacked, and when you land attacks."
+            }
+          ],
+          "source_file": "data/dorweird/powers/cosmoferrum.json"
+        },
+        {
+          "id": "dorweird-ferromagician",
+          "resource_id": "dorweird:ferromagician",
+          "name": {
+            "text": "Ferromagician"
+          },
+          "name_plain": "Ferromagician",
+          "description": [
+            {
+              "text": "You can craft Lodestones with Iron instead of Netherite, and you retain Recovery Compasses on death."
+            }
+          ],
+          "description_plain": "You can craft Lodestones with Iron instead of Netherite, and you retain Recovery Compasses on death.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/item/iron_pickaxe.png",
+              "text": [
+                {
+                  "text": "You can efficiently mine and carry Lodestones without a pickaxe or Silk Touch."
+                }
+              ],
+              "text_plain": "You can efficiently mine and carry Lodestones without a pickaxe or Silk Touch."
+            }
+          ],
+          "source_file": "data/dorweird/powers/ferromagician.json"
+        },
+        {
+          "id": "dorweird-lure",
+          "resource_id": "dorweird:lure",
+          "name": {
+            "text": "Lure",
+            "color": "#b185ff"
+          },
+          "name_plain": "Lure",
+          "description": [
+            {
+              "text": "You can magnetize creatures in your view, dragging them towards you while draining "
+            },
+            {
+              "text": "Cosmoferrum",
+              "color": "#C1FF17"
+            },
+            {
+              "text": " over time."
+            }
+          ],
+          "description_plain": "You can magnetize creatures in your view, dragging them towards you while draining Cosmoferrum over time.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/isaacfanta/active.png",
+              "text": [
+                {
+                  "text": "Lure creatures towards you with ["
+                },
+                {
+                  "keybind": "key.origins.secondary_active",
+                  "color": "#b185ff"
+                },
+                {
+                  "text": "]. "
+                }
+              ],
+              "text_plain": "Lure creatures towards you with [V]. "
+            }
+          ],
+          "source_file": "data/dorweird/powers/lure.json"
+        },
+        {
+          "id": "dorweird-pearlescent",
+          "resource_id": "dorweird:pearlescent",
+          "name": {
+            "text": "Pearlescent"
+          },
+          "name_plain": "Pearlescent",
+          "description": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "Opuses",
+              "color": "#b185ff"
+            },
+            {
+              "text": " you create drop Ender Pearls when removed, and you can devour Ender Pearls for "
+            },
+            {
+              "text": "Cosmoferrum,",
+              "color": "#C1FF17"
+            },
+            {
+              "text": " filling 1/4th of your bar."
+            }
+          ],
+          "description_plain": "The Opuses you create drop Ender Pearls when removed, and you can devour Ender Pearls for Cosmoferrum, filling 1/4th of your bar.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/item/ender_pearl.png",
+              "text": [
+                {
+                  "text": "You cannot use Ender Pearls naturally."
+                }
+              ],
+              "text_plain": "You cannot use Ender Pearls naturally."
+            }
+          ],
+          "source_file": "data/dorweird/powers/pearlescent.json"
+        },
+        {
+          "id": "dorweird-wanderer",
+          "resource_id": "dorweird:wanderer",
+          "name": {
+            "text": "Wanderer"
+          },
+          "name_plain": "Wanderer",
+          "description": [
+            {
+              "text": "Your stomach wards off hunger until you stop moving, and you walk faster as you keep moving. When you stop, you will feel the intense exhaustion all at once, and have your momentum reset."
+            }
+          ],
+          "description_plain": "Your stomach wards off hunger until you stop moving, and you walk faster as you keep moving. When you stop, you will feel the intense exhaustion all at once, and have your momentum reset.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/dorweird/powers/wanderer.json"
+        },
+        {
+          "id": "dorweird-reverie",
+          "resource_id": "dorweird:reverie",
+          "name": {
+            "text": "Diamagnetic"
+          },
+          "name_plain": "Diamagnetic",
+          "description": [
+            {
+              "text": "You hands repel Totems of Undying, preventing you from enduring death with them. Your health is naturally reduced by 2 hearts."
+            }
+          ],
+          "description_plain": "You hands repel Totems of Undying, preventing you from enduring death with them. Your health is naturally reduced by 2 hearts.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/dorweird/powers/reverie.json"
+        },
+        {
+          "id": "dorweird-grasp",
+          "resource_id": "dorweird:grasp",
+          "name": {
+            "text": "Diamagnetic"
+          },
+          "name_plain": "Diamagnetic",
+          "description": [
+            {
+              "text": "The wispy form of your hand makes your attacks do 1/3rd less damage when you don't have "
+            },
+            {
+              "text": "Cosmoferrum.",
+              "color": "#C1FF17"
+            }
+          ],
+          "description_plain": "The wispy form of your hand makes your attacks do 1/3rd less damage when you don't have Cosmoferrum.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/dorweird/powers/grasp.json"
+        },
+        {
+          "id": "dorweird-credits",
+          "resource_id": "dorweird:credits",
+          "name": "§ke§r§n§aCredits§r§ke",
+          "name_plain": "eCreditse",
+          "description": "Created by §dFintrisOrchid§r",
+          "description_plain": "Created by FintrisOrchid",
+          "color": null,
+          "badges": [],
+          "source_file": "data/dorweird/powers/credits.json"
+        }
+      ],
+      "notes": []
+    },
+    {
       "id": "embereyed-eyed",
       "name": "Ember Eyed",
       "description": "Fiends of shimmering plasma, the Ember Eyed's gaze pierces distance; they flicker between space like a dancing flame.",
@@ -3870,6 +4236,23 @@
                 }
               ],
               "text_plain": "Hold [V] to choose a location in your view, and release it to teleport."
+            },
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/particle/flame.png",
+              "text": [
+                {
+                  "text": "Upon appearing, your "
+                },
+                {
+                  "text": "Flickers",
+                  "color": "#FF7800"
+                },
+                {
+                  "text": " deal 4 damage and ignite any entity that you collided with."
+                }
+              ],
+              "text_plain": "Upon appearing, your Flickers deal 4 damage and ignite any entity that you collided with."
             }
           ],
           "source_file": "data/embereyed/powers/flicker.json"
@@ -3905,14 +4288,31 @@
                   "text": "This also places "
                 },
                 {
-                  "text": "A Glimpse of Infinity",
+                  "text": "Dreamer's",
                   "color": "#7700FF"
                 },
                 {
                   "text": " on a much longer cooldown."
                 }
               ],
-              "text_plain": "This also places A Glimpse of Infinity on a much longer cooldown."
+              "text_plain": "This also places Dreamer's on a much longer cooldown."
+            },
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/mob_effect/resistance.png",
+              "text": [
+                {
+                  "text": "Just as your physical body can be struck to trigger "
+                },
+                {
+                  "text": "Dreamer's",
+                  "color": "#FF7800"
+                },
+                {
+                  "text": " effects, your projected conciousness can be struck for the same effects."
+                }
+              ],
+              "text_plain": "Just as your physical body can be struck to trigger Dreamer's effects, your projected conciousness can be struck for the same effects."
             }
           ],
           "source_file": "data/embereyed/powers/dreamer.json"
@@ -3941,12 +4341,37 @@
               "color": "#36d9e6"
             },
             {
-              "text": " lasts for 2 seconds and its duration is reset with each attack."
+              "text": " lasts for 4 seconds and its duration is reset with each attack."
             }
           ],
-          "description_plain": "After using a teleportation ability and landing an attack, you experience a rush of primal urges, increasing your attack speed and producing Starlight proportional to the damage you deal. Coursing lasts for 2 seconds and its duration is reset with each attack.",
+          "description_plain": "After using a teleportation ability and landing an attack, you experience a rush of primal urges, increasing your attack speed and producing Starlight proportional to the damage you deal. Coursing lasts for 4 seconds and its duration is reset with each attack.",
           "color": null,
-          "badges": [],
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/mob_effect/strength.png",
+              "text": [
+                {
+                  "text": "Your damage increases by +5 while "
+                },
+                {
+                  "text": "Coursing",
+                  "color": "#36d9e6"
+                },
+                {
+                  "text": " and the distance you travel with by "
+                },
+                {
+                  "text": "Flickering",
+                  "color": "#FF7800"
+                },
+                {
+                  "text": " is added to your damage. This means you can massively increase your damage by teleporting somewhere and quickly teleporting back, or by skilfully erratically teleporting."
+                }
+              ],
+              "text_plain": "Your damage increases by +5 while Coursing and the distance you travel with by Flickering is added to your damage. This means you can massively increase your damage by teleporting somewhere and quickly teleporting back, or by skilfully erratically teleporting."
+            }
+          ],
           "source_file": "data/embereyed/powers/coursing.json"
         },
         {
@@ -3971,7 +4396,18 @@
           ],
           "description_plain": "The Energy Field generated by your body permeates your clothes and armor, reducing both their general effectiveness and armor toughness by 50%. Water disturbs your Energy Field as well, bringing the same effects of Dreamer and damaging you over time.",
           "color": null,
-          "badges": [],
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "minecraft:textures/item/feather.png",
+              "text": [
+                {
+                  "text": "Your Energy Field renders you immune to the Thorns enchantment, and able to nullify fall damage when sneaking."
+                }
+              ],
+              "text_plain": "Your Energy Field renders you immune to the Thorns enchantment, and able to nullify fall damage when sneaking."
+            }
+          ],
           "source_file": "data/embereyed/powers/field.json"
         },
         {
@@ -4009,6 +4445,189 @@
           "color": null,
           "badges": [],
           "source_file": "data/embereyed/powers/credits.json"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "mycology-fungoon",
+      "name": "Fungoon",
+      "description": "An extremely round, balloon-like mushfolk.",
+      "description_plain": "An extremely round, balloon-like mushfolk.",
+      "color": "#ffffff",
+      "icon": null,
+      "categories": [],
+      "added": null,
+      "updated": null,
+      "author": null,
+      "source": "Fungoon",
+      "resource_id": "mycology:fungoon",
+      "datapack": "Fungoon",
+      "source_file": "data/mycology/origins/fungoon.json",
+      "powers": [
+        {
+          "id": "mycology-fungoon-impact",
+          "resource_id": "mycology:fungoon/impact",
+          "name": "§a[+] §rImpact Resistance",
+          "name_plain": "[+] Impact Resistance",
+          "description": "Kinetic damage of any kind is nullified.",
+          "description_plain": "Kinetic damage of any kind is nullified.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/mycology/powers/fungoon/impact.json"
+        },
+        {
+          "id": "mycology-fungoon-light-inhale",
+          "resource_id": "mycology:fungoon/light/inhale",
+          "name": "§d[A] §rHelium Stores",
+          "name_plain": "[A] Helium Stores",
+          "description": "Your lungs convert oxygen to helium. Use §6[Primary]§r to inhale air, losing weight and eventually floating.",
+          "description_plain": "Your lungs convert oxygen to helium. Use [Primary] to inhale air, losing weight and eventually floating.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "origins:textures/gui/badge/info.png",
+              "text": "This is exhausting, so it requires and consumes food.",
+              "text_plain": "This is exhausting, so it requires and consumes food."
+            },
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/active.png",
+              "text": [
+                "Active ability, use with §6[",
+                {
+                  "keybind": "key.origins.primary_active",
+                  "color": "gold"
+                },
+                "§6]"
+              ],
+              "text_plain": "Active ability, use with [G]"
+            }
+          ],
+          "source_file": "data/mycology/powers/fungoon/light/inhale.json"
+        },
+        {
+          "id": "mycology-fungoon-light-exhale",
+          "resource_id": "mycology:fungoon/light/exhale",
+          "name": "§d[A] §rDeflate",
+          "name_plain": "[A] Deflate",
+          "description": "Using §6[Secondary]§r, you can blow the air out of your lungs, losing air and blowing yourself backwards.",
+          "description_plain": "Using [Secondary], you can blow the air out of your lungs, losing air and blowing yourself backwards.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "origins:textures/gui/badge/info.png",
+              "text": "This is exhausting, so it requires and consumes food.",
+              "text_plain": "This is exhausting, so it requires and consumes food."
+            },
+            {
+              "symbol": "[a]",
+              "sprite": "origins:textures/gui/badge/active.png",
+              "text": [
+                "Active ability, use with §6[",
+                {
+                  "keybind": "key.origins.secondary_active",
+                  "color": "gold"
+                },
+                "§6]"
+              ],
+              "text_plain": "Active ability, use with [V]"
+            }
+          ],
+          "source_file": "data/mycology/powers/fungoon/light/exhale.json"
+        },
+        {
+          "id": "mycology-fungoon-light-float",
+          "resource_id": "mycology:fungoon/light/float",
+          "name": "§a[+] §rHigh Drag",
+          "name_plain": "[+] High Drag",
+          "description": "Your downwards velocity is greatly reduced.",
+          "description_plain": "Your downwards velocity is greatly reduced.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/mycology/powers/fungoon/light/float.json"
+        },
+        {
+          "id": "mycology-fungoon-bouyancy",
+          "resource_id": "mycology:fungoon/bouyancy",
+          "name": "§e[=] §rExtra Bouyant",
+          "name_plain": "[=] Extra Bouyant",
+          "description": "Incoming attacks knock you back much farther, your horizontal velocity is increased, and you rapidly rise in water.",
+          "description_plain": "Incoming attacks knock you back much farther, your horizontal velocity is increased, and you rapidly rise in water.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/mycology/powers/fungoon/bouyancy.json"
+        },
+        {
+          "id": "mycology-fungoon-round",
+          "resource_id": "mycology:fungoon/round",
+          "name": "§c[-] §rImperfectly Rotund",
+          "name_plain": "[-] Imperfectly Rotund",
+          "description": "You're unable to roll and too round to walk or glide, being unable to move on land or equip an Elytra.",
+          "description_plain": "You're unable to roll and too round to walk or glide, being unable to move on land or equip an Elytra.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/mycology/powers/fungoon/round.json"
+        },
+        {
+          "id": "mycology-fungoon-acrophobia-dummy",
+          "resource_id": "mycology:fungoon/acrophobia_dummy",
+          "name": "§c[-] §rAcrophobia",
+          "name_plain": "[-] Acrophobia",
+          "description": "You cannot gain air at high altitudes.",
+          "description_plain": "You cannot gain air at high altitudes.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/mycology/powers/fungoon/acrophobia_dummy.json"
+        },
+        {
+          "id": "mycology-fungoon-pop",
+          "resource_id": "mycology:fungoon/pop",
+          "name": "§c[-] §rEasy Pop",
+          "name_plain": "[-] Easy Pop",
+          "description": "You have 3 less hearts than normal. If you take damage, you'll lose all your air.",
+          "description_plain": "You have 3 less hearts than normal. If you take damage, you'll lose all your air.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "origins:textures/gui/badge/info.png",
+              "text": "After losing your stored air, you cannot gain air or survive long falls for 7 seconds.",
+              "text_plain": "After losing your stored air, you cannot gain air or survive long falls for 7 seconds."
+            }
+          ],
+          "source_file": "data/mycology/powers/fungoon/pop.json"
+        },
+        {
+          "id": "mycology-credits",
+          "resource_id": "mycology:credits",
+          "name": "§6[C] §r§3§nMycology",
+          "name_plain": "[C] Mycology",
+          "description": "This Origin is part of the §3Mycology§r bundle.",
+          "description_plain": "This Origin is part of the Mycology bundle.",
+          "color": null,
+          "badges": [],
+          "source_file": "data/mycology/powers/credits.json"
+        },
+        {
+          "id": "creator-silent-credits",
+          "resource_id": "creator_silent:credits",
+          "name": "§6[C] §r§6§nCredits",
+          "name_plain": "[C] Credits",
+          "description": "All credits go to Silent04 on discord.",
+          "description_plain": "All credits go to Silent04 on discord.",
+          "color": null,
+          "badges": [
+            {
+              "symbol": "[i]",
+              "sprite": "origins:textures/gui/badge/info.png",
+              "text": "For more information, join its server \"Silent's Projects\" online or by typing her server invite into your search browser:\n- §9§nhttps://discord.gg/gYWwjRfNH7",
+              "text_plain": "For more information, join its server \"Silent's Projects\" online or by typing her server invite into your search browser:\n- https://discord.gg/gYWwjRfNH7"
+            }
+          ],
+          "source_file": "data/creator_silent/powers/credits.json"
         }
       ],
       "notes": []
@@ -11752,220 +12371,6 @@
           "color": null,
           "badges": [],
           "source_file": "data/vsawtooth/powers/regen.json"
-        }
-      ],
-      "notes": []
-    },
-    {
-      "id": "wandrian-wandrian",
-      "name": "Wandrian",
-      "description": "The hues across tomorrow's face, the time within the moonlight's lace, my soul poured into art I place; a bridge I've made to walk through space",
-      "description_plain": "The hues across tomorrow's face, the time within the moonlight's lace, my soul poured into art I place; a bridge I've made to walk through space",
-      "color": "#ffffff",
-      "icon": null,
-      "categories": [],
-      "added": null,
-      "updated": null,
-      "author": null,
-      "source": "wandrian",
-      "resource_id": "wandrian:wandrian",
-      "datapack": "wandrian",
-      "source_file": "data/wandrian/origins/wandrian.json",
-      "powers": [
-        {
-          "id": "wandrian-unfurl",
-          "resource_id": "wandrian:unfurl",
-          "name": {
-            "text": "Opus",
-            "color": "#b185ff"
-          },
-          "name_plain": "Opus",
-          "description": [
-            {
-              "text": "You can conjure two bursts of sparks, leaving them swirling where you aim. They await each other, bridging the folds of space in which they sit when both released."
-            }
-          ],
-          "description_plain": "You can conjure two bursts of sparks, leaving them swirling where you aim. They await each other, bridging the folds of space in which they sit when both released.",
-          "color": null,
-          "badges": [
-            {
-              "symbol": "[a]",
-              "sprite": "origins:textures/gui/badge/isaacfanta/active.png",
-              "text": [
-                {
-                  "text": "Spawn an "
-                },
-                {
-                  "text": "Opus",
-                  "color": "#b185ff"
-                },
-                {
-                  "text": " with ["
-                },
-                {
-                  "keybind": "key.origins.primary_active",
-                  "color": "#b185ff"
-                },
-                {
-                  "text": " + "
-                },
-                {
-                  "keybind": "key.attack",
-                  "color": "#b185ff"
-                },
-                {
-                  "text": "], or ["
-                },
-                {
-                  "keybind": "key.origins.primary_active",
-                  "color": "#C1FF17"
-                },
-                {
-                  "text": " + "
-                },
-                {
-                  "keybind": "key.use",
-                  "color": "#C1FF17"
-                },
-                {
-                  "text": "]."
-                }
-              ],
-              "text_plain": "Spawn an Opus with [G + Left Click], or [G + Right Click]."
-            },
-            {
-              "symbol": "[i]",
-              "sprite": "minecraft:textures/item/ender_eye.png",
-              "text": [
-                {
-                  "text": "Your "
-                },
-                {
-                  "text": "Opuses",
-                  "color": "#b185ff"
-                },
-                {
-                  "text": " cost 1 Ender Pearl each to conjure, you spawn with 2 Ender Pearls."
-                }
-              ],
-              "text_plain": "Your Opuses cost 1 Ender Pearl each to conjure, you spawn with 2 Ender Pearls."
-            }
-          ],
-          "source_file": "data/wandrian/powers/unfurl.json"
-        },
-        {
-          "id": "wandrian-stomach",
-          "resource_id": "wandrian:stomach",
-          "name": {
-            "text": "Swirling Stomach"
-          },
-          "name_plain": "Swirling Stomach",
-          "description": [
-            {
-              "text": "You are able to digest raw meat and Ender Pearls for much more nutrients, but other foods are far less saturating. "
-            }
-          ],
-          "description_plain": "You are able to digest raw meat and Ender Pearls for much more nutrients, but other foods are far less saturating. ",
-          "color": null,
-          "badges": [],
-          "source_file": "data/wandrian/powers/stomach.json"
-        },
-        {
-          "id": "wandrian-lure",
-          "resource_id": "wandrian:lure",
-          "name": {
-            "text": "Lure"
-          },
-          "name_plain": "Lure",
-          "description": [
-            {
-              "text": "Nearby animals are compelled to follow you unless you are sneaking."
-            }
-          ],
-          "description_plain": "Nearby animals are compelled to follow you unless you are sneaking.",
-          "color": null,
-          "badges": [],
-          "source_file": "data/wandrian/powers/lure.json"
-        },
-        {
-          "id": "wandrian-pearlescent",
-          "resource_id": "wandrian:pearlescent",
-          "name": {
-            "text": "Pearlescent"
-          },
-          "name_plain": "Pearlescent",
-          "description": [
-            {
-              "text": "The "
-            },
-            {
-              "text": "Opuses",
-              "color": "#b185ff"
-            },
-            {
-              "text": " you create drop Ender Pearls when moved, and you can extract Ender Pearls from mobs you breed. "
-            }
-          ],
-          "description_plain": "The Opuses you create drop Ender Pearls when moved, and you can extract Ender Pearls from mobs you breed. ",
-          "color": null,
-          "badges": [
-            {
-              "symbol": "[i]",
-              "sprite": "minecraft:textures/item/ender_pearl.png",
-              "text": [
-                {
-                  "text": "You cannot use Ender Pearls naturally, or use the Sweeping Edge enchantment."
-                }
-              ],
-              "text_plain": "You cannot use Ender Pearls naturally, or use the Sweeping Edge enchantment."
-            }
-          ],
-          "source_file": "data/wandrian/powers/pearlescent.json"
-        },
-        {
-          "id": "wandrian-wanderer",
-          "resource_id": "wandrian:wanderer",
-          "name": {
-            "text": "Wanderer"
-          },
-          "name_plain": "Wanderer",
-          "description": [
-            {
-              "text": "Your stomach wards off hunger until you stop moving, and you walk faster as you keep moving. When you stop, you will feel the intense exhaustion all at once, and have your momentum reset."
-            }
-          ],
-          "description_plain": "Your stomach wards off hunger until you stop moving, and you walk faster as you keep moving. When you stop, you will feel the intense exhaustion all at once, and have your momentum reset.",
-          "color": null,
-          "badges": [],
-          "source_file": "data/wandrian/powers/wanderer.json"
-        },
-        {
-          "id": "wandrian-reverie",
-          "resource_id": "wandrian:reverie",
-          "name": {
-            "text": "Reverie"
-          },
-          "name_plain": "Reverie",
-          "description": [
-            {
-              "text": "Your fleeing nature has warped your body to be more frail, reducing your hearts by 2."
-            }
-          ],
-          "description_plain": "Your fleeing nature has warped your body to be more frail, reducing your hearts by 2.",
-          "color": null,
-          "badges": [],
-          "source_file": "data/wandrian/powers/reverie.json"
-        },
-        {
-          "id": "wandrian-credits",
-          "resource_id": "wandrian:credits",
-          "name": "§ke§r§n§aCredits§r§ke",
-          "name_plain": "eCreditse",
-          "description": "Created by §dFintrisOrchid§r",
-          "description_plain": "Created by FintrisOrchid",
-          "color": null,
-          "badges": [],
-          "source_file": "data/wandrian/powers/credits.json"
         }
       ],
       "notes": []

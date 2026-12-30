@@ -5,9 +5,13 @@
         "aromaveil_fracture:fracture": "Fracture",
         "aromaveil_fracture:guilty": "Guilty",
         "aromaveil_monolith:monolith": "Monolith",
-        "aromaveil_sylphean:sylphean": "Sylphean"
+        "aromaveil_sylphean:sylphean": "Sylphean",
+        "dorweird:dorweird": "Dorweird",
+        "mycology:fungoon": "Fungoon"
       },
-      "removed": {}
+      "removed": {
+        "wandrian:wandrian": "Wandrian"
+      }
     }
   },
   "known": {
@@ -24,6 +28,7 @@
     "aromaveil_sylphean:sylphean": "Sylphean",
     "aromaveil_tellurgist:tellurgist": "Tellurgist",
     "chaplain:chaplain": "Chaplain",
+    "dorweird:dorweird": "Dorweird",
     "drifter:drifter": "Drifter",
     "ebony:ebony": "Ebony",
     "embereyed:eyed": "Ember Eyed",
@@ -33,12 +38,12 @@
     "kiyotsune:kiyotsune": "Kiyotsune",
     "lucciola:lucciola": "Lucciola",
     "lumisparrow:sparrow": "Sparrow",
+    "mycology:fungoon": "Fungoon",
     "sau_grandling:grandling": "Grandling",
     "skitt:curlz": "Lillian",
     "tetherchrysalis:chrysalis": "Chrysalis",
     "tetherparagons:malefic": "Malefic",
     "tethersubnautic:subnautic": "Subnautic",
-    "vsawtooth:sawtooth": "Sawtooth",
-    "wandrian:wandrian": "Wandrian"
+    "vsawtooth:sawtooth": "Sawtooth"
   }
 }
