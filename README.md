@@ -43,3 +43,5 @@ The panel works only on your computer; it cannot be used on GitHub Pages.
   It survives crawler runs. Commit it.
 - `.admin/`: your last chosen datapacks folder. Not committed.
 - `data/changelog.json`: known origins and the dated changelog. Commit it.
+
+The catalogue loads `data/cards.json` and `data/search.json`, so preview it through `python scripts/admin.py` (or any web server). Opened straight from disk, it only shows the first 12 origins.

@@ -2,9 +2,12 @@
 (function () {
   "use strict";
   const PAGE_SIZE = 12; // origins per page
-  const records = JSON.parse(document.getElementById("catalogue-data").textContent);
   const $ = selector => document.querySelector(selector);
-  const cards = new Map([...$("#cards").children].map(li => [li.dataset.id, li]));
+  const list = $("#cards");
+  const elements = new Map(); // cards already built, by id
+  let records = null;         // every origin, once cards.json has arrived
+  let searchReady = false;
+  let loadingCards, loadingSearch;
   const buttons = [...document.querySelectorAll("#tags button")];
   const modes = [...document.querySelectorAll("#match button")];
   let state = window.Filters.fromURL(location.search);
@@ -73,29 +76,78 @@
     summary.focus();
   });
 
+  function getJSON(url) {
+    return fetch(url).then(response => {
+      if (!response.ok) throw new Error(`${url}: ${response.status}`);
+      return response.json();
+    });
+  }
+
+  // Each file is requested once; a failed request can be retried.
+  function loadCards() {
+    loadingCards = loadingCards || getJSON(list.dataset.src).then(data => {
+      records = data;
+    }).catch(error => { loadingCards = null; throw error; });
+    return loadingCards;
+  }
+
+  function loadSearch() {
+    loadingSearch = loadingSearch || Promise.all([getJSON(list.dataset.search), loadCards()]).then(([text]) => {
+      records.forEach(record => { record.text = text[record.id] || ""; });
+      searchReady = true;
+    }).catch(error => { loadingSearch = null; throw error; });
+    return loadingSearch;
+  }
+
+  function card(record) {
+    if (!elements.has(record.id)) {
+      const holder = document.createElement("template");
+      holder.innerHTML = record.html; // built and escaped by generate.py
+      elements.set(record.id, holder.content.firstElementChild);
+    }
+    return elements.get(record.id);
+  }
+
+  // Updates the controls and address at once; draws when the data is there.
   function apply() {
-    const matching = records.filter(record => window.Filters.matches(record, state));
-    const pages = Math.max(1, Math.ceil(matching.length / PAGE_SIZE));
-    state.page = Math.min(state.page, pages);
-    const start = (state.page - 1) * PAGE_SIZE;
-    const visible = new Set(matching.slice(start, start + PAGE_SIZE).map(r => r.id));
-    for (const [id, card] of cards) card.hidden = !visible.has(id);
-    const shown = matching.length;
-    drawPager(pages);
     buttons.forEach(b => b.setAttribute("aria-pressed", state.tag.includes(b.dataset.tag)));
     $("#tag-count").textContent = state.tag.length ? `(${state.tag.length} selected)` : "";
     modes.forEach(b => b.setAttribute("aria-pressed", (b.dataset.match === "all") === state.all));
-    const range = shown ? `${start + 1}–${start + visible.size}` : "0";
-    $("#count").textContent = `Showing ${range} of ${shown} Origins`
-      + (shown < records.length ? ` (${records.length} in total)` : "");
-    $("#empty").hidden = shown > 0;
     $(".status .clear").hidden = !(state.q || state.tag.length);
+    remember();
+    if (records && (!state.q || searchReady)) { draw(); return; }
+    $("#count").textContent = "Loading…";
+    (state.q ? loadSearch() : loadCards()).then(() => {
+      apply(); // re-check: the query may have changed while loading
+    }).catch(() => {
+      list.hidden = false;
+      $("#count").textContent = "Couldn't load the catalogue data. Reload the page to try again.";
+    });
+  }
 
+  function remember() {
     const query = window.Filters.toURL(state);
     try {
       history.replaceState(null, "", location.pathname + query);
       sessionStorage.setItem("catalogue-query", query);
     } catch (e) { /* sandboxed or storage unavailable */ }
+  }
+
+  function draw() {
+    const matching = records.filter(record => window.Filters.matches(record, state));
+    const pages = Math.max(1, Math.ceil(matching.length / PAGE_SIZE));
+    state.page = Math.min(state.page, pages);
+    const start = (state.page - 1) * PAGE_SIZE;
+    const visible = new Set(matching.slice(start, start + PAGE_SIZE).map(r => r.id));
+    list.replaceChildren(...records.filter(r => visible.has(r.id)).map(card));
+    list.hidden = false;
+    const shown = matching.length;
+    drawPager(pages);
+    const range = shown ? `${start + 1}–${start + visible.size}` : "0";
+    $("#count").textContent = `Showing ${range} of ${shown} Origins`
+      + (shown < records.length ? ` (${records.length} in total)` : "");
+    $("#empty").hidden = shown > 0;
+    remember(); // the page number may have been clamped
   }
 
   function update() {
@@ -107,6 +159,8 @@
 
   let timer;
   $("#q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(update, 120); });
+  // Fetch the search text as soon as someone heads for the search box.
+  $("#q").addEventListener("focus", () => { loadSearch().catch(() => {}); });
   $("#controls").addEventListener("submit", e => { e.preventDefault(); update(); });
   buttons.forEach(button => button.addEventListener("click", () => {
     const tag = button.dataset.tag;
@@ -128,5 +182,7 @@
 
   $("#controls").hidden = false;
   $("#q").value = state.q;
+  // A shared link with filters shouldn't flash the unfiltered first page.
+  list.hidden = !!window.Filters.toURL(state).replace(/[?&]match=all/, "");
   apply();
 })();

@@ -50,14 +50,13 @@ $marker
   </div>
 </form>
 <div class="status"><p id="count" role="status">$total Origins</p><button type="button" class="clear" hidden>Clear filters</button></div>
-<ul id="cards">
+<ul id="cards" data-src="$cards_url" data-search="$search_url">
 $cards
 </ul>
 <nav id="pager" class="pager" aria-label="Catalogue pages" hidden></nav>
 <div id="empty" hidden><p>No origins match these filters.</p><button type="button" class="clear">Clear filters</button></div>
 </main>
 <footer>Data generated $generated</footer>
-<script type="application/json" id="catalogue-data">$data</script>
 <script src="assets/js/search.js"></script>
 <script src="assets/js/filters.js"></script>
 <script src="assets/js/catalogue.js"></script>

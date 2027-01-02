@@ -2,6 +2,7 @@
 """Generate the static Origins Atlas site from data/*.json and templates/."""
 
 import argparse
+import hashlib
 import copy
 import datetime
 import json
@@ -32,6 +33,9 @@ def load(name, default=None):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+PAGE_SIZE = 12  # keep in step with catalogue.js
+
+
 def template(name, **values):
     return Template((ROOT / "templates" / name).read_text(
         encoding="utf-8"
@@ -47,11 +51,12 @@ def write(path, text):
     return 0
 
 
-def embed(data):
-    text = json.dumps(data, ensure_ascii=False, sort_keys=True)
-    return text.replace("&", "\\u0026").replace("<", "\\u003c").replace(
-        ">", "\\u003e"
-    )
+def data_file(name, data):
+    """Write data/<name> and return its URL, versioned so caches can't mix builds."""
+    text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    changed = write(ROOT / "data" / name, text)
+    version = hashlib.sha256(text.encode()).hexdigest()[:10]
+    return f"data/{name}?v={version}", changed
 
 
 def slug(text):
@@ -258,24 +263,21 @@ def card_html(origin):
     )
 
 
-def search_record(origin):
-    """Flattened fields only: search never touches component trees."""
-    return {
-        "id": origin["id"],
-        "tags": [t.lower() for t in origin["tags"]],
-        "text": " ".join(
-            [origin["name"], origin["description_plain"],
-             origin["resource_id"], *origin["tags"]]
-            + [
-                " ".join(
-                    [p["name_plain"], p["description_plain"],
-                     p["resource_id"]]
-                    + [b["text_plain"] for b in p["badges"]]
-                )
-                for p in origin["powers"]
-            ]
-        ).lower(),
-    }
+def search_text(origin):
+    """Every searchable word of an origin, once each."""
+    text = " ".join(
+        [origin["name"], origin["description_plain"],
+         origin["resource_id"], *origin["tags"]]
+        + [
+            " ".join(
+                [p["name_plain"], p["description_plain"],
+                 p["resource_id"]]
+                + [b["text_plain"] for b in p["badges"]]
+            )
+            for p in origin["powers"]
+        ]
+    ).lower()
+    return " ".join(dict.fromkeys(text.split()))
 
 
 def tag_buttons(origins):
@@ -355,17 +357,24 @@ def changelog_html(entries, origins):
 def shared_pages(origins, stamp):
     ordered = sorted(origins, key=lambda o: o["name"].lower())
 
-    written = write(
+    cards = [
+        {"id": o["id"], "tags": [t.lower() for t in o["tags"]], "html": card_html(o)}
+        for o in ordered
+    ]
+    cards_url, cards_changed = data_file("cards.json", cards)
+    search_url, search_changed = data_file(
+        "search.json", {o["id"]: search_text(o) for o in ordered})
+
+    written = cards_changed + search_changed + write(
         ROOT / "index.html",
         template(
             "catalogue.html",
             marker=MARKER,
             total=len(ordered),
             tags=tag_buttons(ordered),
-            cards="\n".join(card_html(o) for o in ordered),
-            data=embed([
-                search_record(o) for o in ordered
-            ]),
+            cards="\n".join(c["html"] for c in cards[:PAGE_SIZE]),
+            cards_url=cards_url,
+            search_url=search_url,
             generated=escape(stamp),
         ),
     )
