@@ -27,6 +27,7 @@
 }
 
 .identity p {
+  white-space: pre-line;
   margin: 6px 0 10px;
   color: var(--text-2);
 }

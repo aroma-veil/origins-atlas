@@ -11,6 +11,7 @@ from html import escape
 from pathlib import Path
 from string import Template
 
+from mc_text import MC_COLORS, render as render_text
 from tips_markdown import render as render_markdown
 from validate import check_data
 
@@ -22,24 +23,6 @@ CURATED = ("icon", "categories", "added", "updated", "author", "source",
 
 BADGE_KEYS = {"[i]": "info", "[*]": "star", "[a]": "active"}
 
-MC_COLORS = {
-    "black": "#000000",
-    "dark_blue": "#0000aa",
-    "dark_green": "#00aa00",
-    "dark_aqua": "#00aaaa",
-    "dark_red": "#aa0000",
-    "dark_purple": "#aa00aa",
-    "gold": "#ffaa00",
-    "gray": "#aaaaaa",
-    "dark_gray": "#555555",
-    "blue": "#5555ff",
-    "green": "#55ff55",
-    "aqua": "#55ffff",
-    "red": "#ff5555",
-    "light_purple": "#ff55ff",
-    "yellow": "#ffff55",
-    "white": "#ffffff",
-}
 
 
 def load(name, default=None):
@@ -160,95 +143,6 @@ def card_chips(tags, limit=3):
     )
 
 
-def mc_color(value):
-    """Convert valid Minecraft named or hexadecimal colors to CSS colors."""
-    if not isinstance(value, str):
-        return None
-
-    value = value.lower().strip()
-
-    if value in MC_COLORS:
-        return MC_COLORS[value]
-
-    if (
-        len(value) in (4, 7)
-        and value.startswith("#")
-        and all(c in "0123456789abcdef" for c in value[1:])
-    ):
-        if len(value) == 4:
-            return "#" + "".join(c * 2 for c in value[1:])
-        return value
-
-    return None
-
-
-def mc_text_html(component, inherited=None):
-    """Render Minecraft text components as safely escaped HTML."""
-    if inherited is None:
-        inherited = {}
-
-    if component is None:
-        return ""
-
-    if isinstance(component, list):
-        return "".join(
-            mc_text_html(item, inherited) for item in component
-        )
-
-    if isinstance(component, (str, int, float)):
-        return escape(str(component)).replace("\n", "<br>")
-
-    if not isinstance(component, dict):
-        return ""
-
-    style = inherited.copy()
-
-    for key in ("bold", "italic", "underlined", "strikethrough"):
-        if key in component:
-            style[key] = component[key]
-
-    if "color" in component:
-        style["color"] = mc_color(component["color"])
-
-    if "text" in component:
-        text = str(component["text"])
-    elif "translate" in component:
-        text = str(
-            component.get("fallback") or component["translate"]
-        )
-    elif "keybind" in component:
-        text = str(component["keybind"])
-    elif "selector" in component:
-        text = str(component["selector"])
-    elif isinstance(component.get("score"), dict):
-        text = str(component["score"].get("value") or "")
-    else:
-        text = ""
-
-    html = escape(text).replace("\n", "<br>")
-
-    if style.get("color"):
-        html = (
-            f'<span style="color:{escape(style["color"])}">'
-            f'{html}</span>'
-        )
-
-    for key, tag in (
-        ("bold", "strong"),
-        ("italic", "em"),
-        ("underlined", "u"),
-        ("strikethrough", "s"),
-    ):
-        if style.get(key):
-            html = f"<{tag}>{html}</{tag}>"
-
-    extra = component.get("extra", [])
-    if extra:
-        html += mc_text_html(extra, style)
-
-    return html
-
-
 def badge_html(badge):
     key = BADGE_KEYS.get(badge["symbol"], "info")
     plain = badge.get("text_plain") or ""
@@ -258,7 +152,7 @@ def badge_html(badge):
         f'aria-label="{escape(plain)}">'
         f'<span aria-hidden="true">{escape(badge["symbol"])}</span>'
         f'<span class="tip" role="tooltip">'
-        f'<span class="badge-text">{escape(plain)}</span>'
+        f'<span class="badge-text">{render_text(badge.get("text"), plain)}</span>'
         f'</span></span>'
     )
 
@@ -280,14 +174,15 @@ def power_html(power):
         f"No definition was found for "
         f"<code>{escape(power['resource_id'])}</code>. "
         "A datapack or mod may not have been included in the scan."
-        if missing else escape(power["description_plain"])
+        if missing else render_text(power.get("description"), power["description_plain"])
     )
 
     return (
         f'<article class="power{" missing" if missing else ""}" '
         f'id="{escape(power["id"])}">'
         f'<div class="power-head">'
-        f'<h3 class="power-name">{escape(power["name_plain"])}</h3>'
+        f'<h3 class="power-name">'
+        f'{escape(power["name_plain"]) if missing else render_text(power.get("name"), power["name_plain"])}</h3>'
         f'{"".join(badge_html(b) for b in power["badges"])}'
         f'{flags}'
         f'<a class="anchor" href="#{escape(power["id"])}" '
@@ -311,21 +206,11 @@ def tips_html(origin):
 
 
 def origin_page(origin, stamp):
-    data = {
-        p["id"]: {
-            "name": p["name"],
-            "description": p["description"],
-            "badges": [b.get("text") for b in p["badges"]],
-        }
-        for p in origin["powers"]
-        if not p.get("missing")
-    }
-
     return template(
         "origin.html",
         marker=MARKER,
         title=escape(origin["name"]),
-        summary=mc_text_html(origin["description"]),
+        summary=render_text(origin["description"], origin["description_plain"]),
         description=escape(" ".join(origin["description_plain"].split())),
         color=escape(accent(origin)),
         icon=icon_html(origin, "../", 72),
@@ -335,7 +220,6 @@ def origin_page(origin, stamp):
         ) or '<p class="muted">This origin has no powers.</p>',
         tips=tips_html(origin),
         count=len(origin["powers"]),
-        data=embed(data),
         generated=escape(stamp),
     )
 
